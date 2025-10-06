@@ -1,0 +1,2048 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه اینترنتی هگمتا وب | فروشگاه آنلاین خرید گوشی موبایل، کالای دیجیتال و لوازم جانبی</title>
+    <link rel="icon" href="./assets/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/output.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+<!--header start section-->
+<section id="header" class="fixed top-0 z-[99] bg-[#fff] w-full">
+    <div id="banner" class="h-[45px] lg:h-[60px] w-full duration-500">
+        <a href="#"><img class="hidden lg:block w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-head.gif" alt=""></a>
+        <a href="./product.html"><img class="flex lg:hidden w-full h-full object-cover"
+                                      src="./assets/img/MOBILESECTIONBANNER-head.gif" alt=""></a>
+    </div>
+
+    <div class="h-[73px] bg-white flex lg:hidden items-center gap-1 !p-[12px]">
+        <div id="header_hamburger" class="cursor-pointer">
+            <img src="./assets/img/header_hamburger.svg" alt="">
+        </div>
+
+        <div id="search-mobile" class="w-full h-[48px] bg-[#f6f5f5] rounded-[22px] flex items-center">
+            <div class="flex items-center h-full gap-2">
+                <div class="mr-2 text-[#e21717]">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 21L16.6588 16.6549C15.209 18.1187 13.223 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11C19 12.073 18.7888 13.0967 18.4056 14.0317"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                    </svg>
+                </div>
+
+                <div class="flex items-center gap-1">
+                    <span class="text-[14px] font-normal text-[#aaaaaa] cursor-text h-[17px] text-red-primary">جستجو در هگمتا وب</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pop-up" class="fixed top-0 w-[100%] h-0 bg-[#fff] z-50 flex flex-col duration-500 overflow-hidden">
+        <div class="h-[80px] mx-5 py-4 flex items-center">
+            <div class="w-full h-[48px] bg-[#f9f9f9] rounded-[24px] flex justify-between items-center">
+                    <span id="exit-pop-up"
+                          class="w-[42px] lg:w-[36px] h-[36px] bg-[#fff] rounded-full mr-[4px] flex justify-center items-center">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M13.7863 12L7.82852 6.04688C7.38789 5.60625 7.38789 4.89375 7.82852 4.45781C8.26914 4.02188 8.98164 4.02188 9.42227 4.45781L16.1723 11.2031C16.5988 11.6297 16.6082 12.3141 16.2051 12.7547L9.42695 19.5469C9.20664 19.7672 8.91602 19.875 8.63008 19.875C8.34414 19.875 8.05352 19.7672 7.8332 19.5469C7.39258 19.1062 7.39258 18.3938 7.8332 17.9578L13.7863 12Z"
+                                fill="currentColor"></path></svg>
+                    </span>
+                <input class="w-full mx-4 outline-none" type="text">
+                <span id="exit-pop-up1"
+                      class="w-[42px] lg:w-[36px] h-[36px] bg-[#fff] rounded-full ml-[4px] flex justify-center items-center">
+                        <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg"><line
+                                x1="6.16218" y1="6.56535" x2="18.8901" y2="19.2933" stroke="currentColor"
+                                stroke-width="2"></line>
+                            <line x1="18.8902" y1="6.1617" x2="6.16229" y2="18.8896"
+                                  stroke="currentColor" stroke-width="2"></line>
+                        </svg>
+                    </span>
+            </div>
+        </div>
+
+        <div class="h-[1px] w-full bg-surface-40"></div>
+        <div class="w-full p-4 flex flex-col gap-4">
+            <div class="flex items-center gap-2">
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path
+                                d="M11.9993 20.0001L4.49932 12.5721C4.00463 12.0907 3.61497 11.5121 3.35487 10.8727C3.09478 10.2333 2.96989 9.54701 2.98806 8.85699C3.00624 8.16697 3.16709 7.48819 3.46048 6.86339C3.75388 6.23859 4.17346 5.68131 4.69281 5.22663C5.21216 4.77196 5.82003 4.42974 6.47814 4.22154C7.13624 4.01333 7.83033 3.94364 8.51669 4.01686C9.20306 4.09007 9.86682 4.30461 10.4662 4.64696C11.0656 4.98931 11.5876 5.45205 11.9993 6.00605C12.7602 4.99403 13.8766 4.30835 15.1233 4.0874C16.37 3.86644 17.6541 4.12669 18.7164 4.81559C19.7787 5.5045 20.5401 6.57076 20.8469 7.79916C21.1536 9.02755 20.983 10.3266 20.3693 11.4341M20.1992 20.2L21.9992 22M15 18C15 18.7956 15.3161 19.5587 15.8787 20.1213C16.4413 20.6839 17.2044 21 18 21C18.7956 21 19.5587 20.6839 20.1213 20.1213C20.6839 19.5587 21 18.7956 21 18C21 17.2044 20.6839 16.4413 20.1213 15.8787C19.5587 15.3161 18.7956 15 18 15C17.2044 15 16.4413 15.3161 15.8787 15.8787C15.3161 16.4413 15 17.2044 15 18Z"
+                                stroke="#A4A4A4" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="text-[14px] font-bold">جستجوهای پرطرفدار</span>
+            </div>
+
+            <div class="flex items-center gap-3 overflow-hidden overflow-x-auto overflow-y-hidden hide-scrollbar hideScrollbar">
+                    <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">پاوربانک</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">آیفون 16</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">ساعت</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+                <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1">
+                        <p class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</p>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path
+                                d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path></svg>
+                    </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mx-auto hidden lg:block">
+        <div class="max-w-screen-xl mx-auto h-[72px] flex justify-between items-center">
+            <div class="flex gap-[24px] relative">
+                <div class="w-[150px] h-[40px] lg:mt-4">
+                    <a href="#" class="text-red-primary lg:font-semibold">
+                        هگمتا وب
+                    </a>
+                </div>
+                <div class="w-[616px] h-[40px] bg-[#f6f5f5] rounded-[22px] relative flex items-center">
+                    <div class="rounded-full w-[36px] h-[36px] absolute right-2 bg-white flex justify-center items-center">
+                        <svg class="text-[#e11010]" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                             xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 21L16.6588 16.6549C15.209 18.1187 13.223 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11C19 12.073 18.7888 13.0967 18.4056 14.0317"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                    <input id="input-search" class="absolute right-12 outline-none h-full placholder-[#a6abb6] "
+                           placeholder="جستجو ..." type="text">
+                    <div id="pop-up-desktop"
+                         class="w-[616px] h-[216px] bg-white absolute top-[50px] shadow-2xl z-60 rounded-[10px] rounded-t-[22px] p-[30px] hidden flex-col gap-4">
+                        <div class="flex gap-4">
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21"
+                                     fill="none">
+                                    <path d="M18.993 9.64601C18.9242 7.89624 18.3464 6.20456 17.3304 4.77828C16.3144 3.352 14.9045 2.25309 13.2733 1.61622C11.642 0.979341 9.86047 0.832167 8.14687 1.19273C6.43326 1.55329 4.86207 2.40593 3.62582 3.64616C2.38958 4.88638 1.542 6.46031 1.18694 8.17507C0.831888 9.88982 0.984788 11.6709 1.6269 13.3001C2.26902 14.9292 3.37246 16.3357 4.80199 17.347C6.23153 18.3584 7.92506 18.9308 9.67504 18.994M10 5V10L11 11M18.1992 18.2L19.9992 20M13 16C13 16.7956 13.3161 17.5587 13.8787 18.1213C14.4413 18.6839 15.2044 19 16 19C16.7956 19 17.5587 18.6839 18.1213 18.1213C18.6839 17.5587 19 16.7956 19 16C19 15.2044 18.6839 14.4413 18.1213 13.8787C17.5587 13.3161 16.7956 13 16 13C15.2044 13 14.4413 13.3161 13.8787 13.8787C13.3161 14.4413 13 15.2044 13 16Z"
+                                          stroke="#A4A4A4" stroke-width="1.5" stroke-linecap="round"
+                                          stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-[14px] font-bold">آخرین جستجوهای شما</p>
+                            </div>
+                        </div>
+                        <div class="text-[14px] font-normal bg-[#f9f9f9] w-[168px] h-[32px] flex justify-between items-center rounded-[8px] px-1 cursor-pointer">
+                            <p>گوشی سامسونگ A16</p>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 12L6 8L10 4" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round"></path>
+                            </svg>
+                        </div>
+                        <div class="flex gap-4">
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                     fill="none">
+                                    <path d="M11.9993 20.0001L4.49932 12.5721C4.00463 12.0907 3.61497 11.5121 3.35487 10.8727C3.09478 10.2333 2.96989 9.54701 2.98806 8.85699C3.00624 8.16697 3.16709 7.48819 3.46048 6.86339C3.75388 6.23859 4.17346 5.68131 4.69281 5.22663C5.21216 4.77196 5.82003 4.42974 6.47814 4.22154C7.13624 4.01333 7.83033 3.94364 8.51669 4.01686C9.20306 4.09007 9.86682 4.30461 10.4662 4.64696C11.0656 4.98931 11.5876 5.45205 11.9993 6.00605C12.7602 4.99403 13.8766 4.30835 15.1233 4.0874C16.37 3.86644 17.6541 4.12669 18.7164 4.81559C19.7787 5.5045 20.5401 6.57076 20.8469 7.79916C21.1536 9.02755 20.983 10.3266 20.3693 11.4341M20.1992 20.2L21.9992 22M15 18C15 18.7956 15.3161 19.5587 15.8787 20.1213C16.4413 20.6839 17.2044 21 18 21C18.7956 21 19.5587 20.6839 20.1213 20.1213C20.6839 19.5587 21 18.7956 21 18C21 17.2044 20.6839 16.4413 20.1213 15.8787C19.5587 15.3161 18.7956 15 18 15C17.2044 15 16.4413 15.3161 15.8787 15.8787C15.3161 16.4413 15 17.2044 15 18Z"
+                                          stroke="#A4A4A4" stroke-width="1.5" stroke-linecap="round"
+                                          stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-[14px] font-bold">جستجو های پرطرفدار</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 overflow-hidden overflow-x-auto overflow-y-hidden hide-scrollbar hideScrollbar">
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">پاوربانک</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">آیفون 16</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">ساعت</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                            <span class="min-w-[124px] h-[35px] rounded-[8px] bg-[#f9f9f9] flex items-center justify-between px-1 cursor-pointer">
+                                <button class="text-[14px] font-normal text-[#505050]">هارد اکسترنال</button>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg"><path d="M10 12L6 8L10 4" stroke="#E10A0A"
+                                                                              stroke-width="1.5" stroke-linecap="round"
+                                                                              stroke-linejoin="round"></path></svg>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button data-dialog-target="modal-login"
+                        class="w-[135px] h-[41px] border border-surface-normal rounded-[10px] flex justify-center items-center gap-1 text-[#e31e1e] cursor-pointer">
+                    <svg class="rotate-180" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M8.71505 4C7.85847 4 7.27617 4.00078 6.82608 4.03755C6.38767 4.07337 6.16347 4.1383 6.00707 4.21799C5.63074 4.40973 5.32478 4.7157 5.13303 5.09202C5.05334 5.24842 4.98842 5.47262 4.9526 5.91104C4.91582 6.36113 4.91505 6.94342 4.91505 7.8V15.2843C4.91505 16.1408 4.91582 16.7231 4.9526 17.1732C4.98842 17.6116 5.05334 17.8358 5.13303 17.9922C5.32478 18.3686 5.63074 18.6745 6.00707 18.8663C6.16347 18.946 6.38767 19.0109 6.82609 19.0467C7.27617 19.0835 7.85847 19.0843 8.71504 19.0843H11.1759C11.9835 19.0843 12.5325 19.0836 12.9576 19.0508C13.3721 19.0188 13.5853 18.9607 13.7342 18.8898C14.1484 18.6925 14.4823 18.3587 14.6796 17.9444C14.7505 17.7956 14.8086 17.5823 14.8405 17.1679C14.8733 16.7427 14.874 16.1937 14.874 15.3861L14.874 14.959C14.874 14.4067 15.3217 13.959 15.874 13.959C16.4263 13.959 16.874 14.4067 16.874 14.959L16.874 15.3861L16.874 15.425V15.425C16.874 16.184 16.874 16.8105 16.8346 17.3217C16.7937 17.8523 16.7059 18.3412 16.4852 18.8045C16.0905 19.6331 15.4229 20.3007 14.5943 20.6954C14.131 20.9161 13.6421 21.0039 13.1115 21.0448C12.6002 21.0843 11.9738 21.0843 11.2148 21.0843H11.1759H8.71504H8.67382C7.86882 21.0843 7.20443 21.0843 6.66322 21.0401C6.10112 20.9941 5.58442 20.8956 5.09909 20.6483C4.34644 20.2648 3.73452 19.6529 3.35102 18.9002C3.10373 18.4149 3.00517 17.8982 2.95924 17.3361C2.91503 16.7949 2.91504 16.1306 2.91505 15.3256V15.3255V15.2843V7.8V7.75873C2.91503 6.95374 2.91502 6.28938 2.95924 5.74818C3.00517 5.18608 3.10373 4.66937 3.35102 4.18404C3.73451 3.43139 4.34644 2.81947 5.09908 2.43597C5.58442 2.18868 6.10112 2.09012 6.66322 2.04419C7.20442 1.99998 7.86878 1.99999 8.67375 2H8.71505H11.1758H11.2147C11.9738 1.99999 12.6002 1.99998 13.1115 2.03942C13.6421 2.08035 14.131 2.16812 14.5944 2.38885C15.4229 2.78355 16.0905 3.45115 16.4852 4.27966C16.7059 4.74298 16.7937 5.2319 16.8346 5.76255C16.874 6.27379 16.874 6.90027 16.874 7.65929V7.6593L16.874 7.6982L16.874 8.12528C16.874 8.67756 16.4263 9.12528 15.874 9.12528C15.3217 9.12528 14.874 8.67756 14.874 8.12528L14.874 7.6982C14.874 6.89056 14.8733 6.34156 14.8405 5.91638C14.8086 5.5019 14.7505 5.28868 14.6796 5.13983C14.4822 4.72557 14.1485 4.39177 13.7342 4.19442C13.5853 4.12351 13.3721 4.06547 12.9576 4.03349C12.5325 4.00069 11.9835 4 11.1758 4H8.71505ZM10.8966 7.41399C11.2871 7.02346 11.9202 7.02346 12.3108 7.41399C12.7013 7.80451 12.7013 8.43768 12.3108 8.8282L10.601 10.5379H21C21.5523 10.5379 22 10.9857 22 11.5379C22 12.0902 21.5523 12.5379 21 12.5379H10.601L12.3108 14.2477C12.7013 14.6382 12.7013 15.2714 12.3108 15.6619C11.9202 16.0524 11.2871 16.0524 10.8966 15.6619L7.4797 12.2451C7.08918 11.8545 7.08918 11.2214 7.4797 10.8308L10.8966 7.41399Z"
+                              fill="currentColor"></path>
+                    </svg>
+                    <p class="text-[14px] font-normal">ورود | ثبت‌نام</p>
+                </button>
+                <div data-dialog-backdrop="modal-login"
+                        data-dialog-backdrop-close="true"
+                        class="pointer-events-none fixed inset-0 z-[999] grid h-screen w-screen place-items-center opacity-0 transition-opacity duration-300">
+                    <!-- پس‌زمینه تار و نیمه‌شفاف -->
+                    <div class="absolute inset-0 bg-black/30 backdrop-blur-sm z-0"></div>
+
+                    <!-- Modal محتوا -->
+                    <section data-dialog="modal-login"
+                            class="relative m-4 w-full max-w-md rounded-xl bg-white px-6 py-6 shadow-lg z-10 transition-all duration-300 scale-95 opacity-0">
+                        <!-- دکمه بستن -->
+                        <div class="flex w-full cursor-pointer justify-end" data-dialog-close="true">
+                            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <line x1="6.16218" y1="6.56535" x2="18.8901" y2="19.2933" stroke="currentColor"
+                                      stroke-width="2"/>
+                                <line x1="18.8902" y1="6.1617" x2="6.16229" y2="18.8896" stroke="currentColor"
+                                      stroke-width="2"/>
+                            </svg>
+                        </div>
+
+                        <!-- عنوان -->
+                        <div class="flex w-full flex-col items-center justify-center">
+                            <div class="flex w-full items-center justify-center font-mainFa text-[20px] font-bold">ورود
+                                یا ثبت نام
+                            </div>
+                            <div class="mt-[34px] font-mainFa font-medium text-dark_grey">
+                                لطفا برای ادامه شماره همراه خود را وارد نمایید
+                            </div>
+
+                            <!-- فیلد شماره همراه -->
+                            <div class="mt-[25px] flex w-full justify-center">
+                                <div class="w-full">
+                                    <div dir="rtl" class="relative flex h-[50px] w-full justify-start font-mainFa">
+                                        <div class="absolute z-20 flex justify-start px-[5px] -mt-[13px] h-[20px] w-full duration-150">
+                                            <div class="z-20 flex justify-start duration-150 bg-white scale-75 text-red-primary">
+                                                <span class="px-[10px]"> شماره همراه</span>
+                                            </div>
+                                        </div>
+                                        <div class="relative h-[50px] w-full">
+                                            <div class="flex h-full w-full flex-row items-center justify-between rounded-[8px] px-[5px] text-[16px] border-[1px] border-red-primary focus-within:border-[2px]">
+                                                <input inputmode="text"
+                                                        type="tel"
+                                                        class="text-base-text-light-1 h-full w-full bg-transparent px-4 font-mainFa caret-primary-40 outline-none"
+                                                        value=""/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- پیام خطا -->
+                            <div class="flex w-full justify-start px-[10px] text-[12px] text-red-primary invisible">
+                                شماره همراه وارد شده اشتباه است
+                            </div>
+
+                            <!-- دکمه ادامه -->
+                            <button
+                                    class="mt-[18px] flex h-[56px] w-full select-none items-center justify-center rounded-[10px] font-mainFa text-[18px] font-bold text-white cursor-default bg-red-600">
+                                ادامه
+                            </button>
+
+                            <!-- متن شرایط -->
+                            <div class="mt-[40px] flex w-full flex-row items-start font-mainFa text-[12px] text-center">
+                                <div class="flex h-[60px] w-full flex-row items-start justify-center gap-[3px] break-words">
+                                    <span>ورود شما به معنای پذیرش </span>
+                                    <p class="underline text-red-500 cursor-pointer">شرایط و قوانین هگمتا وب</p>
+                                    <span> است.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="w-[42px] h-[42px] flex justify-center items-center border border-surface-normal rounded-[10px] group relative cursor-pointer">
+                    <img src="./assets/img/header_cart.svg" alt="">
+                    <div class="absolute top-[24px] z-10 ml-[40px] border-surface-normal hidden w-[420px] flex-col items-end justify-center gap-1 rounded-lg p-4  pr-[20px] text-[14px] font-light  text-black duration-500  lg:group-hover:flex">
+                        <div class="z-10 ml-[160px] h-[32px] w-[32px] rotate-45 border-surface-normal border-l border-t  bg-white"></div>
+                        <div class=" -mt-[20px] ml-[130px] h-full w-full rounded-[14px] border-surface-normal border bg-white  py-[13px] shadow-2xl ">
+                            <div class=" flex h-full w-full flex-col items-center gap-[10px] text-[16px] font-semibold text-[#CDCDCD]">
+                                <div class="mt-[8px] flex w-full justify-end border-b px-[16px]">
+                                    <a href="#">
+                                        <div class="mb-[5px] flex flex-row items-center gap-[18px] text-[#0085ff]">
+                                            <p class="text-[12px] font-medium  ">مشاهده سبد خرید</p>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div><img alt="logo basket empty" loading="lazy" width="100" height="100"
+                                          decoding="async" data-nimg="1" style="color: transparent;"
+                                          src="./assets/img/basket-empty.gif"></div>
+                                <div>سبد خرید شما خالی است</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-screen-xl mx-auto h-[72px] flex items-center gap-6">
+            <div id="category-kala"
+                 class="flex gap-1 items-center text-[#6b6b6b] hover:text-[#e31d1d] cursor-pointer relative">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M4.16176 15.9368C4 16.3273 4 16.8223 4 17.8125C4 18.8026 4 19.2977 4.16176 19.6882C4.37743 20.2089 4.79136 20.6226 5.31205 20.8382C5.70257 21 6.19764 21 7.18777 21C8.1779 21 8.67272 21 9.06323 20.8382C9.58392 20.6226 9.9975 20.2089 10.2132 19.6882C10.3749 19.2977 10.3749 18.8026 10.3749 17.8125C10.3749 16.8224 10.3749 16.3273 10.2132 15.9368C9.9975 15.4161 9.58392 15.0024 9.06323 14.7867C8.67272 14.625 8.1779 14.625 7.18777 14.625C6.19763 14.625 5.70257 14.625 5.31205 14.7867C4.79136 15.0024 4.37743 15.4161 4.16176 15.9368Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M14.7868 5.31178C14.6251 5.70229 14.6251 6.19736 14.6251 7.18748C14.6251 8.17761 14.6251 8.67268 14.7868 9.0632C15.0025 9.58388 15.4164 9.99758 15.9371 10.2133C16.3276 10.375 16.8227 10.375 17.8128 10.375C18.803 10.375 19.2978 10.375 19.6883 10.2133C20.209 9.99758 20.6226 9.58388 20.8382 9.0632C21 8.67268 21 8.17762 21 7.1875C21 6.19737 21 5.70229 20.8382 5.31178C20.6226 4.7911 20.209 4.37743 19.6883 4.16176C19.2978 4 18.803 4 17.8128 4C16.8227 4 16.3276 4 15.9371 4.16176C15.4164 4.37743 15.0025 4.7911 14.7868 5.31178Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M4.16176 5.31178C4 5.70229 4 6.19736 4 7.18748C4 8.17761 4 8.67268 4.16176 9.0632C4.37743 9.58388 4.79136 9.99758 5.31205 10.2133C5.70257 10.375 6.19764 10.375 7.18777 10.375C8.1779 10.375 8.67272 10.375 9.06323 10.2133C9.58392 9.99758 9.9975 9.58388 10.2132 9.0632C10.3749 8.67268 10.3749 8.17762 10.3749 7.1875C10.3749 6.19737 10.3749 5.70229 10.2132 5.31178C9.9975 4.7911 9.58392 4.37743 9.06323 4.16176C8.67272 4 8.1779 4 7.18777 4C6.19763 4 5.70257 4 5.31205 4.16176C4.79136 4.37743 4.37743 4.7911 4.16176 5.31178Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M14.7868 15.9368C14.6251 16.3273 14.6251 16.8223 14.6251 17.8125C14.6251 18.8026 14.6251 19.2977 14.7868 19.6882C15.0025 20.2089 15.4164 20.6226 15.9371 20.8382C16.3276 21 16.8227 21 17.8128 21C18.803 21 19.2978 21 19.6883 20.8382C20.209 20.6226 20.6226 20.2089 20.8382 19.6882C21 19.2977 21 18.8026 21 17.8125C21 16.8224 21 16.3273 20.8382 15.9368C20.6226 15.4161 20.209 15.0024 19.6883 14.7867C19.2978 14.625 18.803 14.625 17.8128 14.625C16.8227 14.625 16.3276 14.625 15.9371 14.7867C15.4164 15.0024 15.0025 15.4161 14.7868 15.9368Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span class="text-[16px] font-bold">دسته بندی کالاها</span>
+                <div id="sub-menu" class="max-h-[560px] h-[480px] hidden overflow-hidden absolute z-50 top-[39px]">
+                    <div class="max-h-[560px] h-[480px] w-[1143px] bg-[#fff] flex justify-start">
+                        <div class="w-[232px] max-h-[542px] flex flex-col items-start">
+                            <div id="category-model" data-content="mobile"
+                                 class="flex w-full text-red-500 bg-[#FFFAFA] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-mobile.png" alt=""></div>
+                                <span>موبایل</span>
+                            </div>
+                            <div id="category-model" data-content="mobile1"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-mobile1.png" alt="">
+                                </div>
+                                <span>لوازم جانبی موبایل</span>
+                            </div>
+                            <div id="category-model" data-content="headphone"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/headphone-category.png" alt="">
+                                </div>
+                                <span>هدفون هندزفری</span>
+                            </div>
+                            <div id="category-model" data-content="laptop"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-laptop.png" alt=""></div>
+                                <span>لپ تاپ و تبلت</span>
+                            </div>
+                            <div id="category-model" data-content="computer"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-computer.png" alt="">
+                                </div>
+                                <span>کامپیوتر</span>
+                            </div>
+                            <div id="category-model" data-content="clock"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-clock.png" alt=""></div>
+                                <span>ساعت هوشمند</span>
+                            </div>
+                            <div id="category-model" data-content="gaming"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-gaming.png" alt=""></div>
+                                <span>گیمینگ</span>
+                            </div>
+                            <div id="category-model" data-content="audio"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-audio.png" alt=""></div>
+                                <span>صوتی و تصویری</span>
+                            </div>
+                            <div id="category-model" data-content="save"
+                                 class="flex w-full text-[#505050] cursor-pointer items-center py-3 pr-6 text-[14px] font-bold  text-text-normal">
+                                <div class="w-[24px] h-[24px]"><img src="./assets/img/category-save.png" alt=""></div>
+                                <span>تجهیزات ذخیره سازی</span>
+                            </div>
+                        </div>
+                        <div class="w-full px-[24px] flex flex-col">
+                            <div class="h-[60px] text-[12px] font-bold text-[#0085ff] pt-[10px] pb-[26px] flex">
+                                <a class="flex items-center" href="#">
+                                    <span> همه محصولات <span>موبایل</span></span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                         fill="none">
+                                        <path d="M15.41 16.59L10.83 12L15.41 7.41L14 6L8 12L14 18L15.41 16.59Z"
+                                              fill="#0085FF"></path>
+                                    </svg>
+                                </a>
+
+                            </div>
+                            <div class="flex flex-col h-[615px]">
+                                <div id="menu-item" class="flex w-full flex-row flex-wrap ">
+                                    <div class="min-w-[154px] max-w-[270px] pl-3 flex flex-col">
+                                        <p class="text-[#565656] before:content-[' '] relative left-[5px] mb-4 flex cursor-pointer items-center overflow-hidden text-ellipsis text-nowrap pr-[2px] text-right text-[14px] font-bold text-text-normal before:ml-[3px] before:block before:h-[14px] before:w-[2px] before:min-w-[2px] before:bg-red-600 hover:text-primary-normal">
+                                            موبایل بر اساس برند</p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                    </div>
+
+                                    <div class="min-w-[154px] max-w-[270px] pl-3 flex flex-col">
+                                        <p class="text-[#565656] before:content-[' '] relative left-[5px] mb-4 flex cursor-pointer items-center overflow-hidden text-ellipsis text-nowrap pr-[2px] text-right text-[14px] font-bold text-text-normal before:ml-[3px] before:block before:h-[14px] before:w-[2px] before:min-w-[2px] before:bg-red-600 hover:text-primary-normal">
+                                            موبایل بر اساس کاربرد</p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                    </div>
+
+                                    <div class="min-w-[154px] max-w-[270px] pl-3 flex flex-col">
+                                        <p class="text-[#565656] before:content-[' '] relative left-[5px] mb-4 flex cursor-pointer items-center overflow-hidden text-ellipsis text-nowrap pr-[2px] text-right text-[14px] font-bold text-text-normal before:ml-[3px] before:block before:h-[14px] before:w-[2px] before:min-w-[2px] before:bg-red-600 hover:text-primary-normal">
+                                            موبایل بر اساس قیمت</p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                        <p class="mb-4 cursor-pointer overflow-hidden text-ellipsis text-nowrap text-right text-[12px] text-text-40 hover:text-primary-normal">
+                                            موبایل سامسونگ
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="shadow"
+                     class="fixed left-0 right-0 top-[203px] min-h-screen w-screen bg-black opacity-30 hidden z-[49]">
+
+                </div>
+            </div>
+            <a href="./installment.html" class="flex items-center group gap-1">
+                <svg class="text-[#757575] lg:group-hover:text-[#e11010]" width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_10152_59209)">
+                        <path d="M20.9941 5.46872C20.973 4.04259 19.8813 3.00147 18.4576 3.00098C14.1532 3.00049 9.84826 3.00098 5.54335 3C5.35281 3 5.16423 3.01277 4.97859 3.055C3.82698 3.31675 3.00244 4.34903 3.00146 5.53895C2.999 8.45358 2.99998 11.3682 3.00195 14.2828C3.00244 14.4351 3.01766 14.5883 3.03878 14.7396C3.20084 15.9211 4.21887 16.8842 5.39111 16.9013C7.04413 16.9259 8.69764 16.9107 10.3511 16.9063C10.7116 16.9053 11.0539 16.6273 11.1521 16.2836C11.243 15.9678 11.0878 15.6088 10.771 15.4035C10.6227 15.3073 10.4611 15.2704 10.2839 15.2709C8.69813 15.2734 7.1119 15.2709 5.52616 15.2734C5.14507 15.2739 4.89462 15.0833 4.72617 14.7602C4.64121 14.5971 4.63679 14.4199 4.63679 14.2416C4.63728 12.4658 4.63925 10.69 4.63336 8.91471C4.63286 8.76297 4.66675 8.72466 4.82095 8.72515C7.20913 8.73055 9.59732 8.72908 11.9855 8.72908C14.3737 8.72908 16.7741 8.73105 19.1682 8.72466C19.3357 8.72417 19.3666 8.77033 19.3632 8.92552C19.3524 9.39058 19.3563 9.85614 19.3602 10.3212C19.3637 10.7681 19.7531 11.1782 20.1725 11.1845C20.5875 11.1914 20.998 10.7823 20.999 10.3364C21.0034 8.71386 21.0177 7.09129 20.9941 5.46872ZM19.1883 7.09571C16.7874 7.09178 14.3864 7.09276 11.9855 7.09276C9.58455 7.09276 7.22043 7.09129 4.83814 7.0962C4.68345 7.09669 4.62746 7.07017 4.63286 6.89976C4.64711 6.46564 4.64956 6.03004 4.63434 5.59542C4.61813 5.12201 4.99284 4.63092 5.60179 4.63337C9.86447 4.65007 14.1272 4.64221 18.3903 4.64221C19.0022 4.64221 19.3568 4.99482 19.3588 5.60672C19.3602 6.04772 19.3519 6.48872 19.3632 6.92972C19.3671 7.07557 19.3185 7.09571 19.1883 7.09571ZM21.6993 16.9102C21.44 18.2784 20.7422 19.3656 19.5851 20.1357C18.6383 20.7657 17.5884 21.0378 16.4451 20.9219C15.3524 20.8114 14.3928 20.395 13.6022 19.6402C12.426 18.5175 11.902 17.1341 12.0886 15.5091C12.2369 14.2205 12.8341 13.1587 13.833 12.3406C14.9198 11.4507 16.1775 11.0917 17.5727 11.2813C18.822 11.4512 19.8459 12.0459 20.6557 13.0085C21.246 13.7112 21.5844 14.5274 21.7273 15.4295C21.7376 15.4934 21.7111 15.5837 21.8162 15.6019C21.7455 15.5027 21.7646 15.3824 21.7474 15.2729C21.3285 12.5856 18.5981 10.7082 15.9334 11.2788C13.3114 11.8401 11.6412 14.2868 12.0749 16.9318C12.4427 19.1736 14.439 20.9214 16.7191 20.9971C19.0017 21.0727 21.0245 19.5896 21.6355 17.387C21.7076 17.1263 21.7563 16.8586 21.8162 16.5939C21.6718 16.6592 21.7194 16.8026 21.6993 16.9102Z"
+                              fill="currentColor"></path>
+                        <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                              fill="currentColor"></path>
+                        <path d="M21.7477 15.2733C21.3288 12.5861 18.5984 10.7086 15.9337 11.2793C13.3118 11.8406 11.6416 14.2872 12.0752 16.9322C12.443 19.1741 14.4393 20.9219 16.7194 20.9975C19.002 21.0731 21.0249 19.59 21.6358 17.3875C21.708 17.1267 21.7566 16.8591 21.8165 16.5944V15.6024C21.7458 15.5032 21.7649 15.3828 21.7477 15.2733ZM16.9046 19.3592C15.1052 19.3573 13.6349 17.8884 13.6344 16.092C13.6344 14.2921 15.1229 12.8076 16.9198 12.8164C18.7172 12.8252 20.1831 14.302 20.1777 16.0984C20.1718 17.9012 18.7069 19.3612 16.9046 19.3592Z"
+                              fill="currentColor"></path>
+                        <path d="M20.9941 5.46872C20.973 4.04259 19.8813 3.00147 18.4576 3.00098C14.1532 3.00049 9.84826 3.00098 5.54335 3C5.35281 3 5.16423 3.01277 4.97859 3.055C3.82698 3.31675 3.00244 4.34903 3.00146 5.53895C2.999 8.45358 2.99998 11.3682 3.00195 14.2828C3.00244 14.4351 3.01766 14.5883 3.03878 14.7396C3.20084 15.9211 4.21887 16.8842 5.39111 16.9013C7.04413 16.9259 8.69764 16.9107 10.3511 16.9063C10.7116 16.9053 11.0539 16.6273 11.1521 16.2836C11.243 15.9678 11.0878 15.6088 10.771 15.4035C10.6227 15.3073 10.4611 15.2704 10.2839 15.2709C8.69813 15.2734 7.1119 15.2709 5.52616 15.2734C5.14507 15.2739 4.89462 15.0833 4.72617 14.7602C4.64121 14.5971 4.63679 14.4199 4.63679 14.2416C4.63728 12.4658 4.63925 10.69 4.63336 8.91471C4.63286 8.76297 4.66675 8.72466 4.82095 8.72515C7.20913 8.73055 9.59732 8.72908 11.9855 8.72908C14.3737 8.72908 16.7741 8.73105 19.1682 8.72466C19.3357 8.72417 19.3666 8.77033 19.3632 8.92552C19.3524 9.39058 19.3563 9.85614 19.3602 10.3212C19.3637 10.7681 19.7531 11.1782 20.1725 11.1845C20.5875 11.1914 20.998 10.7823 20.999 10.3364C21.0034 8.71386 21.0177 7.09129 20.9941 5.46872ZM19.1883 7.09571C16.7874 7.09178 14.3864 7.09276 11.9855 7.09276C9.58455 7.09276 7.22043 7.09129 4.83814 7.0962C4.68345 7.09669 4.62746 7.07017 4.63286 6.89976C4.64711 6.46564 4.64956 6.03004 4.63434 5.59542C4.61813 5.12201 4.99284 4.63092 5.60179 4.63337C9.86447 4.65007 14.1272 4.64221 18.3903 4.64221C19.0022 4.64221 19.3568 4.99482 19.3588 5.60672C19.3602 6.04772 19.3519 6.48872 19.3632 6.92972C19.3671 7.07557 19.3185 7.09571 19.1883 7.09571Z"
+                              fill="currentColor"></path>
+                        <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                              fill="currentColor"></path>
+                        <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                              fill="currentColor"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_10152_59209">
+                            <rect width="18.8162" height="18" fill="currentColor" transform="translate(3 3)"></rect>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <p class="text-[#757575] lg:group-hover:text-[#e11010]">خرید اقساطی</p>
+            </a>
+            <a href="./mag.html" class="flex items-center group gap-1">
+                <svg xmlns="http://www.w3.org/2000/svg" class="text-[#757575]" width="24" height="24"
+                     viewBox="0 0 24 24" fill="none">
+                    <g clip-path="url(#clip0_12643_82371)">
+                        <path d="M15.8594 12.05V9.78998L17.5694 10.92L15.8594 12.05Z" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M5.85938 8.71997H8.99937" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M5.85938 12.66H7.71937" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M12 6.89C12 6.12352 12.3045 5.38844 12.8465 4.84646C13.3884 4.30448 14.1235 4 14.89 4H21.42"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M12.0001 6.89C12.0001 6.12352 11.6956 5.38844 11.1536 4.84646C10.6116 4.30448 9.87655 4 9.11008 4H2.58008"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M12.0001 6.89C12.0001 6.12352 11.6956 5.38844 11.1536 4.84646C10.6116 4.30448 9.87655 4 9.11008 4H2.58008V17.28H9.11008C9.87655 17.28 10.6116 17.5845 11.1536 18.1265C11.6956 18.6684 12.0001 19.4035 12.0001 20.17C12.0001 19.4035 12.3046 18.6684 12.8465 18.1265C13.3885 17.5845 14.1236 17.28 14.8901 17.28H21.4201V4H14.8901C14.1236 4 13.3885 4.30448 12.8465 4.84646C12.3046 5.38844 12.0001 6.12352 12.0001 6.89Z"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_12643_82371">
+                            <rect width="24" height="24" fill="white"></rect>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <p class="text-[#757575] lg:group-hover:text-[#e11010]">مجله وی جی لند</p>
+            </a>
+            <a href="./goldenoffer.html" class="flex items-center group gap-1">
+                <svg class="text-[#757575] lg:group-hover:text-[#e11010]" width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10.7543 3.45879C11.4721 2.84707 12.5279 2.84707 13.2457 3.45879L14.4667 4.49929C14.7743 4.76143 15.1567 4.91985 15.5596 4.952L17.1587 5.07961C18.0988 5.15463 18.8454 5.90117 18.9204 6.8413L19.048 8.4404C19.0802 8.84327 19.2386 9.22573 19.5007 9.53333L20.5412 10.7543C21.1529 11.4721 21.1529 12.5279 20.5412 13.2457L19.5007 14.4667C19.2386 14.7743 19.0802 15.1567 19.048 15.5596L18.9204 17.1587C18.8454 18.0988 18.0988 18.8454 17.1587 18.9204L15.5596 19.048C15.1567 19.0802 14.7743 19.2386 14.4667 19.5007L13.2457 20.5412C12.5279 21.1529 11.4721 21.1529 10.7543 20.5412L9.53333 19.5007C9.22573 19.2386 8.84327 19.0802 8.4404 19.048L6.8413 18.9204C5.90117 18.8454 5.15463 18.0988 5.07961 17.1587L4.952 15.5596C4.91985 15.1567 4.76143 14.7743 4.49929 14.4667L3.45879 13.2457C2.84707 12.5279 2.84707 11.4721 3.45879 10.7543L4.49929 9.53333C4.76143 9.22573 4.91985 8.84327 4.952 8.4404L5.07961 6.8413C5.15463 5.90117 5.90117 5.15463 6.8413 5.07961L8.4404 4.952C8.84327 4.91985 9.22573 4.76143 9.53333 4.49929L10.7543 3.45879Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M14 10L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                    <path d="M10 10H10.1V10.1H10V10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                    <path d="M14 14H14.1V14.1H14V14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                </svg>
+                <p class="text-[#757575] lg:group-hover:text-[#e11010]">پیشنهاد طلایی</p>
+            </a>
+            <a href="#" class="flex items-center group gap-1">
+                <svg class="text-[#757575] lg:group-hover:text-[#e11010]" xmlns="http://www.w3.org/2000/svg" width="24"
+                     height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M13.1072 17.4495C12.5591 18.1831 11.4499 18.1836 10.9008 17.4505C9.5983 15.7106 7.90407 13.4101 7.01424 12.1773C6.32476 11.2223 6 9.96081 6 8.93611C6 5.65788 8.68648 3 12 3C15.3135 3 18 5.65788 18 8.93611C18 9.96081 17.6747 11.2223 16.9858 12.1773C16.0964 13.4096 14.4077 15.7096 13.1072 17.4495Z"
+                          stroke="currentColor" stroke-width="2" stroke-miterlimit="10"></path>
+                    <path d="M12 10.5C12.8284 10.5 13.5 9.82843 13.5 9C13.5 8.17157 12.8284 7.5 12 7.5C11.1716 7.5 10.5 8.17157 10.5 9C10.5 9.82843 11.1716 10.5 12 10.5Z"
+                          stroke="currentColor" stroke-width="2" stroke-miterlimit="10"></path>
+                    <path d="M9 21H14.7283" stroke="currentColor" stroke-width="2" stroke-miterlimit="10"
+                          stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <p class="text-[#757575] lg:group-hover:text-[#e11010]">شعب وی جی لند</p>
+            </a>
+            <a href="./insurance.html" class="flex items-center group gap-1 relative">
+                <svg class="text-[#757575] lg:group-hover:text-[#e11010]" width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_28725_13753)">
+                        <path d="M12 1V2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M8 19.4916V20.6611V20.6728C8 21.958 8.895 23 10 23C11.105 23 12 21.958 12 20.6728V12"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M8.33333 13C10.3586 11.0392 13.6414 11.0392 15.6667 13C17.6919 11.0392 20.9748 11.0392 23 13C22.9841 6.92279 18.0659 2 12 2C5.93411 2 1.01589 6.92279 1 13C3.02522 11.0392 6.30811 11.0392 8.33333 13Z"
+                              stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_28725_13753">
+                            <rect width="24" height="24" fill="white"></rect>
+                        </clipPath>
+                    </defs>
+                </svg>
+                <p class="text-[#757575] lg:group-hover:text-[#e11010]">خرید بیمه موبایل</p>
+                <div class="w-[54px] h-[28px] bg-[#e10a0a] absolute left-[-34%] top-[-90%] rounded-2xl flex justify-center items-center">
+                    <p class="text-white text-[14px] font-normal">کارکرده</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+<div id="side-bar"
+     class="fixed top-0 z-[99] flex h-full w-full select-none items-start justify-start overflow-auto duration-300 translate-x-full">
+    <div id="side-bar2" class="fixed left-0 top-0 z-[97] h-screen w-0 bg-transparent opacity-10"></div>
+    <div class=" z-[97] flex min-h-screen w-[300px] overflow-scroll bg-white px-[16px] pb-[80px] pt-[30px]">
+        <div class=" relative flex h-full w-full flex-col items-start ">
+            <div class="w-full">
+                <a href="#" class="text-red-primary">
+                    هگمتا وب
+                </a>
+            </div>
+            <a href="./goldenoffer.html">
+                <div class="flex mt-5 h-[40px] w-full flex-row items-center gap-[10px] border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.6241 24C11.2237 24 10.8215 23.871 10.4872 23.6129L8.35666 21.9665L5.64757 22.0574C4.79536 22.0828 4.04233 21.5431 3.80723 20.7344L3.06155 18.163L0.815303 16.6601C0.11186 16.1894 -0.178331 15.3099 0.111862 14.5194L1.0357 12.0043L0.111862 9.48197C-0.178331 8.69147 0.110023 7.81192 0.815303 7.34125L3.05787 5.84565L3.80723 3.26878C4.04049 2.46011 4.79903 1.91675 5.64757 1.94582L8.35115 2.03851L10.489 0.388438C11.1594 -0.129479 12.0943 -0.129479 12.7628 0.388438L14.8933 2.03487L17.6024 1.94401C18.4565 1.91493 19.2077 2.45829 19.4428 3.26697L20.1885 5.83838L22.4347 7.34125C23.1381 7.81192 23.4283 8.69147 23.1381 9.48197L22.2143 11.997L23.1381 14.5194C23.4283 15.3099 23.14 16.1894 22.4347 16.6601L20.1921 18.1557L19.4409 20.7326C19.2058 21.5413 18.4491 22.081 17.6006 22.0555L14.8989 21.9629L12.761 23.6129C12.4267 23.8692 12.0245 24 11.6241 24ZM8.34931 20.1438C8.76072 20.1438 9.16111 20.2801 9.4862 20.5309L11.6167 22.1773L13.7601 20.5309C14.1017 20.2674 14.5315 20.1293 14.9613 20.1438L17.663 20.2365L18.4197 17.6578C18.5391 17.2453 18.8036 16.8873 19.1618 16.6474L21.4043 15.1518L20.4842 12.6258C20.3354 12.2224 20.3354 11.779 20.4842 11.3755L21.408 8.86229L19.1618 7.35397C18.8018 7.11409 18.5391 6.75427 18.4197 6.34176L17.6741 3.77035L14.9613 3.85576C14.526 3.8703 14.1017 3.734 13.7601 3.46868L11.6296 1.82225C11.6259 1.81862 11.6204 1.81862 11.6167 1.82225L9.4862 3.46868C9.14458 3.73218 8.71664 3.8703 8.28502 3.85576L5.58329 3.76308L4.82658 6.34176C4.7072 6.75427 4.44272 7.11409 4.08457 7.35397L1.842 8.84956L2.76217 11.3755C2.91094 11.779 2.91094 12.2224 2.76217 12.6258L1.83833 15.1409L4.08457 16.6492C4.44455 16.8891 4.7072 17.2489 4.82658 17.6596L5.57227 20.231L8.28502 20.1456C8.30523 20.1456 8.32727 20.1438 8.34931 20.1438Z"
+                              fill="#E10A0A"></path>
+                        <path d="M7.64667 16.8062C7.44191 16.8062 7.23716 16.7279 7.08039 16.5727C6.76845 16.2608 6.76845 15.7537 7.08039 15.4417L15.0372 7.48493C15.3491 7.17299 15.8562 7.17299 16.1682 7.48493C16.4801 7.79687 16.4801 8.30396 16.1682 8.6159L8.21136 16.5727C8.05619 16.7295 7.85143 16.8062 7.64667 16.8062Z"
+                              fill="#E10A0A"></path>
+                        <path d="M9.25283 11.1814C7.94429 11.1814 6.87891 10.116 6.87891 8.80751C6.87891 7.49898 7.94429 6.43359 9.25283 6.43359C10.5614 6.43359 11.6267 7.49898 11.6267 8.80751C11.6267 10.116 10.5614 11.1814 9.25283 11.1814ZM9.25283 8.03487C8.82571 8.03487 8.47858 8.382 8.47858 8.80911C8.47858 9.23623 8.82571 9.58336 9.25283 9.58336C9.67994 9.58336 10.0271 9.23623 10.0271 8.80911C10.0271 8.382 9.67994 8.03487 9.25283 8.03487Z"
+                              fill="#E10A0A"></path>
+                        <path d="M14.0087 17.5645C12.7001 17.5645 11.6348 16.4991 11.6348 15.1906C11.6348 13.882 12.7001 12.8167 14.0087 12.8167C15.3172 12.8167 16.3826 13.882 16.3826 15.1906C16.3826 16.4991 15.3172 17.5645 14.0087 17.5645ZM14.0087 14.4179C13.5816 14.4179 13.2344 14.7651 13.2344 15.1922C13.2344 15.6193 13.5816 15.9664 14.0087 15.9664C14.4358 15.9664 14.7829 15.6193 14.7829 15.1922C14.7829 14.7651 14.4342 14.4179 14.0087 14.4179Z"
+                              fill="#E10A0A"></path>
+                    </svg>
+                    <span> پیشنهاد ویژه</span>
+                </div>
+            </a>
+            <a class="w-full" href="./mag.html">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.251 8.03525V6.71692L11.2485 7.37609L10.251 8.03525Z" stroke="#E10C14"
+                              stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M4.41797 6.09277H6.24964" stroke="#E10C14" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M4.41797 8.39105H5.50297" stroke="#E10C14" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M8 5.02525C8 4.57814 8.17761 4.14934 8.49377 3.83319C8.80992 3.51703 9.23872 3.33942 9.68583 3.33942H13.495"
+                              stroke="#E10C14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M7.99988 5.02525C7.99988 4.57814 7.82227 4.14934 7.50611 3.83319C7.18996 3.51703 6.76116 3.33942 6.31405 3.33942H2.50488"
+                              stroke="#E10C14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M7.99988 5.02525C7.99988 4.57814 7.82227 4.14934 7.50611 3.83319C7.18996 3.51703 6.76116 3.33942 6.31405 3.33942H2.50488V11.0861H6.31405C6.76116 11.0861 7.18996 11.2637 7.50611 11.5799C7.82227 11.896 7.99988 12.3248 7.99988 12.7719C7.99988 12.3248 8.1775 11.896 8.49365 11.5799C8.80981 11.2637 9.23861 11.0861 9.68572 11.0861H13.4949V3.33942H9.68572C9.23861 3.33942 8.80981 3.51703 8.49365 3.83319C8.1775 4.14934 7.99988 4.57814 7.99988 5.02525Z"
+                              stroke="#E10C14" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span>مجله هگمتا وب</span>
+                </div>
+            </a>
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13 11.0091V14.0091H3V11.0091" stroke="#E10A0A" stroke-width="1.5"
+                              stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M2 5.00909V7.27242C2 8.23191 2.8741 9.00909 3.95324 9.00909H4.04676C5.1259 9.00909 6 8.22871 6 7.27242"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M10 7.27277C10 8.23225 9.1259 9.00944 8.04676 9.00944H7.95324C6.8741 9.00944 6 8.22906 6 7.27277"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M10 7.27277C10 8.22906 10.8741 9.00944 11.9532 9.00944H12.0468C13.1259 9.00944 14 8.23225 14 7.27277V5.00909"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M14 5.00909H2L4.05862 2.00909H11.9414L14 5.00909Z" stroke="#E10A0A" stroke-width="1.5"
+                              stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span>شعب هگمتا وب</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M2.01591 0C1.04311 0 0.443359 0.878062 0.443359 1.70964V12.2657C0.443359 12.5669 0.623565 12.8389 0.900943 12.9563C1.17832 13.0737 1.49905 13.0139 1.71534 12.8042L4.45712 10.1468C4.46255 10.1415 4.46677 10.1384 4.46942 10.1367H4.55664V11.4427C4.55664 12.3112 5.26069 13.0152 6.12919 13.0152H12.7323C12.7493 13.0152 12.7657 13.0212 12.7787 13.032L15.5205 15.3098C15.7442 15.4956 16.0551 15.5354 16.3184 15.4118C16.5816 15.2883 16.7498 15.0237 16.7498 14.7329V5.68485C16.7498 4.81636 16.0457 4.1123 15.1772 4.1123H12.6365V1.70964C12.6365 0.878062 12.0367 0 11.0639 0H2.01591ZM12.6365 5.6123V8.42711C12.6365 9.25869 12.0367 10.1367 11.0639 10.1367H6.05664V11.4427C6.05664 11.4827 6.08912 11.5152 6.12919 11.5152H12.7323C13.0994 11.5152 13.4549 11.6436 13.7372 11.8782L15.2498 13.1347V5.68485C15.2498 5.64479 15.2173 5.6123 15.1772 5.6123H12.6365ZM5.33237 8.63675H11.0558C11.0599 8.63406 11.0668 8.62847 11.0761 8.61758C11.104 8.58508 11.1365 8.52007 11.1365 8.42711V1.70964C11.1365 1.61667 11.104 1.55167 11.0761 1.51917C11.0668 1.50828 11.0599 1.50268 11.0558 1.5H2.02399C2.01992 1.50268 2.01305 1.50828 2.00372 1.51917C1.97586 1.55167 1.94336 1.61667 1.94336 1.70964V10.4943L3.41317 9.06969C3.68979 8.80157 4.05915 8.63675 4.46077 8.63675H5.28091C5.28945 8.63646 5.29803 8.63631 5.30664 8.63631C5.31525 8.63631 5.32383 8.63646 5.33237 8.63675ZM2.02831 1.49783C2.02833 1.49794 2.02752 1.4984 2.02583 1.49887C2.02745 1.49795 2.0283 1.49772 2.02831 1.49783ZM11.0515 1.49783C11.0515 1.49772 11.0524 1.49795 11.054 1.49887C11.0523 1.4984 11.0515 1.49794 11.0515 1.49783ZM11.0515 8.63892C11.0515 8.63881 11.0523 8.63835 11.054 8.63788C11.0524 8.63878 11.0516 8.63902 11.0515 8.63892ZM6.98913 2.39453C7.30751 2.39472 7.5883 2.45935 7.83147 2.58843C8.07483 2.71769 8.26285 2.89333 8.39556 3.11534C8.52602 3.32962 8.59534 3.58192 8.59462 3.83987C8.59847 4.02745 8.55941 4.21309 8.48102 4.37969C8.41016 4.52783 8.31922 4.66324 8.21135 4.78126C8.10713 4.8935 7.92015 5.08243 7.65039 5.34804C7.58734 5.41007 7.52749 5.47596 7.47114 5.54538C7.43215 5.59268 7.39847 5.64497 7.37083 5.70113C7.34906 5.74615 7.3316 5.79354 7.31872 5.84253C7.30673 5.88986 7.28849 5.97218 7.26452 6.09064C7.22336 6.34172 7.09308 6.46725 6.8737 6.46725C6.82068 6.46875 6.76792 6.45862 6.71849 6.43745C6.66906 6.41627 6.62395 6.38448 6.5858 6.34392C6.50798 6.26188 6.46907 6.13998 6.46907 5.97821C6.45897 5.63878 6.57139 5.30876 6.78173 5.06034C6.9026 4.91935 7.03001 4.78532 7.16343 4.65878C7.30378 4.52359 7.40522 4.42157 7.46775 4.35273C7.52983 4.28471 7.58298 4.20748 7.62564 4.12326C7.66835 4.03914 7.69052 3.94427 7.69 3.84791C7.69126 3.75567 7.6744 3.66421 7.64059 3.57981C7.60677 3.4954 7.55679 3.42003 7.49407 3.35886C7.36344 3.22615 7.19513 3.1598 6.98913 3.1598C6.74769 3.15961 6.56999 3.22653 6.45605 3.36058C6.3421 3.49463 6.24561 3.69197 6.16658 3.9526C6.09206 4.22547 5.95059 4.36191 5.74215 4.36191C5.68412 4.36314 5.6265 4.35102 5.57298 4.32632C5.51945 4.30163 5.4712 4.2649 5.43131 4.21849C5.3469 4.12307 5.30469 4.01981 5.30469 3.90872C5.30451 3.67925 5.37139 3.44682 5.50531 3.21143C5.63923 2.97623 5.83447 2.78128 6.09102 2.62658C6.34757 2.47188 6.64694 2.39453 6.98913 2.39453ZM6.71735 6.83009C6.7782 6.80577 6.84331 6.79402 6.90879 6.79554V6.79815C6.97317 6.79724 7.03709 6.80929 7.09675 6.83361C7.15641 6.85793 7.21062 6.89401 7.25615 6.93972C7.30168 6.98544 7.33762 7.03985 7.36184 7.09975C7.38606 7.15965 7.39807 7.22382 7.39716 7.28846C7.39716 7.44295 7.34801 7.56364 7.24969 7.65053C7.1568 7.73626 7.03496 7.7834 6.90879 7.78242C6.78028 7.78411 6.65577 7.73764 6.55957 7.65209C6.46004 7.5652 6.41028 7.44356 6.41028 7.28716C6.40878 7.22194 6.42084 7.15712 6.4457 7.09684C6.47055 7.03656 6.50766 6.98215 6.55464 6.93708C6.60116 6.8908 6.6565 6.85441 6.71735 6.83009Z"
+                              fill="#E10A0A"></path>
+                    </svg>
+                    <span>پرسش های متداول</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.5 16.625C13.435 16.625 16.625 13.435 16.625 9.5C16.625 5.56497 13.435 2.375 9.5 2.375C5.56497 2.375 2.375 5.56497 2.375 9.5C2.375 13.435 5.56497 16.625 9.5 16.625Z"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M9.5 8.7085V12.6668" stroke="#E10A0A" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M9.46094 6.3335H9.5401V6.41266H9.46094V6.3335Z" stroke="#E10A0A" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span> راهنمای خرید</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7.56836 8.17621L7.56836 1" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                        <path d="M5.57422 2.99339L7.56761 1L9.561 2.99339" stroke="#E10A0A" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M1.98681 13.0602H13.1498C13.5902 13.0602 13.9472 12.7776 13.9472 12.429L13.9472 6.11659C13.9472 5.76797 13.5902 5.48535 13.1498 5.48535L1.98681 5.48535C1.54644 5.48535 1.18945 5.76797 1.18945 6.11659L1.18945 12.429C1.18945 12.7776 1.54644 13.0602 1.98681 13.0602Z"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <span>شرایط بازگشت کالا</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.72908 16.5433L9.99537 17.2445L9.99538 17.2445L9.72908 16.5433ZM9.26961 16.5433L9.00332 17.2445L9.00332 17.2445L9.26961 16.5433ZM3.95768 3.125H15.041V1.625H3.95768V3.125ZM15.0827 3.16667V8.04718H16.5827V3.16667H15.0827ZM3.91602 8.04718V3.16667H2.41602V8.04718H3.91602ZM15.0827 8.04718C15.0827 13.3751 10.5633 15.4242 9.46279 15.8422L9.99538 17.2445C11.168 16.7991 16.5827 14.4067 16.5827 8.04718H15.0827ZM2.41602 8.04718C2.41602 14.4067 7.83075 16.7991 9.00332 17.2445L9.53591 15.8422C8.43536 15.4242 3.91602 13.3751 3.91602 8.04718H2.41602ZM9.46279 15.8422C9.46994 15.8395 9.48282 15.8362 9.49935 15.8362C9.51588 15.8362 9.52875 15.8395 9.5359 15.8422L9.00332 17.2445C9.32547 17.3668 9.67323 17.3668 9.99537 17.2445L9.46279 15.8422ZM15.041 3.125C15.064 3.125 15.0827 3.14365 15.0827 3.16667H16.5827C16.5827 2.31523 15.8925 1.625 15.041 1.625V3.125ZM3.95768 1.625C3.10624 1.625 2.41602 2.31523 2.41602 3.16667H3.91602C3.91602 3.14365 3.93467 3.125 3.95768 3.125V1.625Z"
+                              fill="#E10A0A"></path>
+                        <path d="M12.4053 7.65533C12.6982 7.36244 12.6982 6.88756 12.4053 6.59467C12.1124 6.30178 11.6376 6.30178 11.3447 6.59467L12.4053 7.65533ZM8.70833 10.2917L8.178 10.822C8.31866 10.9626 8.50942 11.0417 8.70833 11.0417C8.90725 11.0417 9.09801 10.9626 9.23866 10.822L8.70833 10.2917ZM7.65533 8.178C7.36244 7.88511 6.88756 7.88511 6.59467 8.178C6.30178 8.4709 6.30178 8.94577 6.59467 9.23866L7.65533 8.178ZM11.3447 6.59467L8.178 9.76134L9.23866 10.822L12.4053 7.65533L11.3447 6.59467ZM9.23866 9.76134L7.65533 8.178L6.59467 9.23866L8.178 10.822L9.23866 9.76134Z"
+                              fill="#E10A0A"></path>
+                    </svg>
+                    <span>حریم خصوصی</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <div class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.0421 14.6458L10.186 2.77083C9.88134 2.24306 9.11955 2.24306 8.81484 2.77083L1.95881 14.6458C1.65409 15.1736 2.03498 15.8333 2.64441 15.8333H16.3565C16.9659 15.8333 17.3468 15.1736 17.0421 14.6458Z"
+                              stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M9.46094 12.6665H9.5401V12.7457H9.46094V12.6665Z" stroke="#E10A0A" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M9.5 7.125V10.2917" stroke="#E10A0A" stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                    </svg>
+                    <span>شرایط و قوانین</span>
+                </div>
+            </a>
+
+            <a class="w-full" href="#">
+                <a href="./installment.html"
+                   class="flex h-[52px] flex-row items-center gap-[10px] border-t w-full border-light_grey text-[16px] font-bold text-dark_grey">
+                    <svg class="text-red-500" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_10152_59209)">
+                            <path d="M20.9941 5.46872C20.973 4.04259 19.8813 3.00147 18.4576 3.00098C14.1532 3.00049 9.84826 3.00098 5.54335 3C5.35281 3 5.16423 3.01277 4.97859 3.055C3.82698 3.31675 3.00244 4.34903 3.00146 5.53895C2.999 8.45358 2.99998 11.3682 3.00195 14.2828C3.00244 14.4351 3.01766 14.5883 3.03878 14.7396C3.20084 15.9211 4.21887 16.8842 5.39111 16.9013C7.04413 16.9259 8.69764 16.9107 10.3511 16.9063C10.7116 16.9053 11.0539 16.6273 11.1521 16.2836C11.243 15.9678 11.0878 15.6088 10.771 15.4035C10.6227 15.3073 10.4611 15.2704 10.2839 15.2709C8.69813 15.2734 7.1119 15.2709 5.52616 15.2734C5.14507 15.2739 4.89462 15.0833 4.72617 14.7602C4.64121 14.5971 4.63679 14.4199 4.63679 14.2416C4.63728 12.4658 4.63925 10.69 4.63336 8.91471C4.63286 8.76297 4.66675 8.72466 4.82095 8.72515C7.20913 8.73055 9.59732 8.72908 11.9855 8.72908C14.3737 8.72908 16.7741 8.73105 19.1682 8.72466C19.3357 8.72417 19.3666 8.77033 19.3632 8.92552C19.3524 9.39058 19.3563 9.85614 19.3602 10.3212C19.3637 10.7681 19.7531 11.1782 20.1725 11.1845C20.5875 11.1914 20.998 10.7823 20.999 10.3364C21.0034 8.71386 21.0177 7.09129 20.9941 5.46872ZM19.1883 7.09571C16.7874 7.09178 14.3864 7.09276 11.9855 7.09276C9.58455 7.09276 7.22043 7.09129 4.83814 7.0962C4.68345 7.09669 4.62746 7.07017 4.63286 6.89976C4.64711 6.46564 4.64956 6.03004 4.63434 5.59542C4.61813 5.12201 4.99284 4.63092 5.60179 4.63337C9.86447 4.65007 14.1272 4.64221 18.3903 4.64221C19.0022 4.64221 19.3568 4.99482 19.3588 5.60672C19.3602 6.04772 19.3519 6.48872 19.3632 6.92972C19.3671 7.07557 19.3185 7.09571 19.1883 7.09571ZM21.6993 16.9102C21.44 18.2784 20.7422 19.3656 19.5851 20.1357C18.6383 20.7657 17.5884 21.0378 16.4451 20.9219C15.3524 20.8114 14.3928 20.395 13.6022 19.6402C12.426 18.5175 11.902 17.1341 12.0886 15.5091C12.2369 14.2205 12.8341 13.1587 13.833 12.3406C14.9198 11.4507 16.1775 11.0917 17.5727 11.2813C18.822 11.4512 19.8459 12.0459 20.6557 13.0085C21.246 13.7112 21.5844 14.5274 21.7273 15.4295C21.7376 15.4934 21.7111 15.5837 21.8162 15.6019C21.7455 15.5027 21.7646 15.3824 21.7474 15.2729C21.3285 12.5856 18.5981 10.7082 15.9334 11.2788C13.3114 11.8401 11.6412 14.2868 12.0749 16.9318C12.4427 19.1736 14.439 20.9214 16.7191 20.9971C19.0017 21.0727 21.0245 19.5896 21.6355 17.387C21.7076 17.1263 21.7563 16.8586 21.8162 16.5939C21.6718 16.6592 21.7194 16.8026 21.6993 16.9102Z"
+                                  fill="currentColor"></path>
+                            <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                                  fill="currentColor"></path>
+                            <path d="M21.7477 15.2733C21.3288 12.5861 18.5984 10.7086 15.9337 11.2793C13.3118 11.8406 11.6416 14.2872 12.0752 16.9322C12.443 19.1741 14.4393 20.9219 16.7194 20.9975C19.002 21.0731 21.0249 19.59 21.6358 17.3875C21.708 17.1267 21.7566 16.8591 21.8165 16.5944V15.6024C21.7458 15.5032 21.7649 15.3828 21.7477 15.2733ZM16.9046 19.3592C15.1052 19.3573 13.6349 17.8884 13.6344 16.092C13.6344 14.2921 15.1229 12.8076 16.9198 12.8164C18.7172 12.8252 20.1831 14.302 20.1777 16.0984C20.1718 17.9012 18.7069 19.3612 16.9046 19.3592Z"
+                                  fill="currentColor"></path>
+                            <path d="M20.9941 5.46872C20.973 4.04259 19.8813 3.00147 18.4576 3.00098C14.1532 3.00049 9.84826 3.00098 5.54335 3C5.35281 3 5.16423 3.01277 4.97859 3.055C3.82698 3.31675 3.00244 4.34903 3.00146 5.53895C2.999 8.45358 2.99998 11.3682 3.00195 14.2828C3.00244 14.4351 3.01766 14.5883 3.03878 14.7396C3.20084 15.9211 4.21887 16.8842 5.39111 16.9013C7.04413 16.9259 8.69764 16.9107 10.3511 16.9063C10.7116 16.9053 11.0539 16.6273 11.1521 16.2836C11.243 15.9678 11.0878 15.6088 10.771 15.4035C10.6227 15.3073 10.4611 15.2704 10.2839 15.2709C8.69813 15.2734 7.1119 15.2709 5.52616 15.2734C5.14507 15.2739 4.89462 15.0833 4.72617 14.7602C4.64121 14.5971 4.63679 14.4199 4.63679 14.2416C4.63728 12.4658 4.63925 10.69 4.63336 8.91471C4.63286 8.76297 4.66675 8.72466 4.82095 8.72515C7.20913 8.73055 9.59732 8.72908 11.9855 8.72908C14.3737 8.72908 16.7741 8.73105 19.1682 8.72466C19.3357 8.72417 19.3666 8.77033 19.3632 8.92552C19.3524 9.39058 19.3563 9.85614 19.3602 10.3212C19.3637 10.7681 19.7531 11.1782 20.1725 11.1845C20.5875 11.1914 20.998 10.7823 20.999 10.3364C21.0034 8.71386 21.0177 7.09129 20.9941 5.46872ZM19.1883 7.09571C16.7874 7.09178 14.3864 7.09276 11.9855 7.09276C9.58455 7.09276 7.22043 7.09129 4.83814 7.0962C4.68345 7.09669 4.62746 7.07017 4.63286 6.89976C4.64711 6.46564 4.64956 6.03004 4.63434 5.59542C4.61813 5.12201 4.99284 4.63092 5.60179 4.63337C9.86447 4.65007 14.1272 4.64221 18.3903 4.64221C19.0022 4.64221 19.3568 4.99482 19.3588 5.60672C19.3602 6.04772 19.3519 6.48872 19.3632 6.92972C19.3671 7.07557 19.3185 7.09571 19.1883 7.09571Z"
+                                  fill="currentColor"></path>
+                            <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                                  fill="currentColor"></path>
+                            <path d="M19.357 16.0382C19.3732 16.5411 19.0992 16.8716 18.6145 16.9021C18.3159 16.9212 18.0148 16.906 17.7148 16.906V16.9094C17.4579 16.9094 17.2011 16.9119 16.9438 16.9089C16.3972 16.9026 16.0903 16.5976 16.0873 16.0544C16.0849 15.528 16.0834 15.0015 16.0878 14.4756C16.0932 13.8494 16.6196 13.4831 17.2119 13.6879C17.5341 13.7993 17.7172 14.0665 17.7271 14.454C17.733 14.6868 17.733 14.9195 17.7266 15.1518C17.7236 15.2466 17.7492 15.278 17.8474 15.2756C18.0861 15.2682 18.3252 15.2697 18.5634 15.2741C19.0255 15.2824 19.3428 15.5904 19.357 16.0382Z"
+                                  fill="currentColor"></path>
+                        </g>
+
+                        <defs>
+                            <clipPath id="clip0_10152_59209">
+                                <rect width="18.8162" height="18" fill="currentColor" transform="translate(3 3)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <span>خرید اقساطی</span>
+                </a>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!--desktop-slider start section-->
+<section class="w-full lg:h-[300px] xl:h-[400px] mt-[124px] lg:mt-[200px]">
+    <div class="swiper swiper-banner h-full">
+        <div class="swiper-wrapper w-full h-full">
+            <div class="swiper-slide w-full h-full">
+                <a href="#"><img class="hidden lg:block w-full h-full object-cover"
+                                 src="./assets/img/DESKTOPSLIDE-1.webp" alt=""></a>
+                <a href="#"><img class="block lg:hidden w-full h-full object-cover"
+                                 src="./assets/img/MOBILESLIDE-1.webp" alt=""></a>
+            </div>
+            <div class="swiper-slide w-full h-full">
+                <a href="#"><img class="hidden lg:block w-full h-full object-cover"
+                                 src="./assets/img/DESKTOPSLIDE-2.jpg" alt=""></a>
+                <a href="#"><img class="block lg:hidden w-full h-full object-cover" src="./assets/img/MOBILESLIDE-2.jpg"
+                                 alt=""></a>
+            </div>
+            <div class="swiper-slide w-full h-full">
+                <a href="#"><img class="hidden lg:block w-full h-full object-cover"
+                                 src="./assets/img/DESKTOPSLIDE-3.webp" alt=""></a>
+                <a href="#"><img class="block lg:hidden w-full h-full object-cover"
+                                 src="./assets/img/MOBILESLIDE-3.webp" alt=""></a>
+            </div>
+            <div class="swiper-slide w-full h-full">
+                <a href="#"><img class="hidden lg:block w-full h-full object-cover"
+                                 src="./assets/img/DESKTOPSLIDE-4.webp" alt=""></a>
+                <a href="#"><img class="block lg:hidden w-full h-full object-cover"
+                                 src="./assets/img/MOBILESLIDE-4.webp" alt=""></a>
+            </div>
+            <div class="swiper-slide w-full h-full">
+                <a href="#"><img class="hidden lg:block w-full h-full object-cover"
+                                 src="./assets/img/DESKTOPSLIDE-5.webp" alt=""></a>
+                <a href="#"><img class="block lg:hidden w-full h-full object-cover"
+                                 src="./assets/img/MOBILESLIDE-5.webp" alt=""></a>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+    </div>
+</section>
+<!--desktop-slider end section-->
+<!--Popular categories start section-->
+<section class="w-full">
+    <div class="flex flex-col items-center">
+        <div class="h-[94px] flex flex-col justify-center items-center gap-2">
+            <h2 class="text-[20px] md:text-[22px] font-normal">دسته بندی های پربازدید</h2>
+            <svg width="46" height="4" viewBox="0 0 46 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="46" y1="1.99609" y2="1.99609" stroke="#E10A0A" stroke-width="3"></line>
+            </svg>
+        </div>
+        <div class="swiper swiper-circle w-full lg:w-[1024px] xl:w-[1280px] h-[181px] overflow-hidden">
+            <div class="swiper-wrapper !flex !justify-between">
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-mobile.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">گوشی موبایل</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-laptop.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">لپتاپ</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-Headphone.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">هدفون و هندزفری</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-speaker.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">اسپیکر و بلندگو</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-clock.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">ساعت هوشمند</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-save.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">تجهیزات ذخیره سازی</p>
+                </a>
+
+                <a class="swiper-slide !flex !flex-col items-center justify-center gap-4" href="#">
+                    <img class="w-[90px] lg:w-[130px] h-[90px] lg:h-[130px]"
+                         src="./assets/img/DESKTOPSECTIONBANNER-powerbank.jpeg" alt="">
+                    <p class="text-[12px] sm:text-[14px] font-semibold">شارژر و پاوربانک</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Popular categories end section-->
+
+<section class="w-full mt-5 lg:mt-10">
+    <div class="w-full lg:w-[1024px] xl:w-[1280px] mx-auto flex flex-col lg:flex-row justify-center items-center gap-4 px-[10px] lg:px-0">
+        <a class="w-full lg:w-[504px] xl:w-[632px] h-[80px] xl:h-[104px]" href="#">
+            <img class="hidden lg:block w-full h-full rounded-[10px]" src="./assets/img/DESKTOPSECTIONBANNER-job.jpeg"
+                 alt="">
+            <img class="block lg:hidden w-full h-full rounded-[10px]" src="./assets/img/MOBILESECTIONBANNER-job.jpeg"
+                 alt="">
+        </a>
+
+        <a class="w-full lg:w-[504px] xl:w-[632px] h-[80px] xl:h-[104px]" href="#">
+            <img class="hidden lg:block w-full h-full rounded-[10px]"
+                 src="./assets/img/DESKTOPSECTIONBANNER-digital.jpeg" alt="">
+            <img class="block lg:hidden w-full h-full rounded-[10px]"
+                 src="./assets/img/MOBILESECTIONBANNER-digital.jpeg" alt="">
+        </a>
+    </div>
+</section>
+<section class="w-full bg-[#d20707] mt-[30px]">
+    <div class="flex items-center justify-center h-[65px] lg:h-[88px] gap-1">
+        <img src="./assets/img/big_white_golden_offer.svg" alt="">
+        <h2 class="text-[26px] font-normal text-white">تخفیف تایم</h2>
+    </div>
+    <div class="swiper swiper-card w-full lg:w-[1024px] xl:w-[1280px] h-[302px] lg:h-[402px] !pb-[20px] !px-[10px] lg:px-0">
+        <div class="swiper-wrapper !w-max">
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex flex-col items-center gap-2 lg:gap-2.5">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px]"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class=" shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex flex-col items-center gap-2 lg:gap-2.5">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px]"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class=" shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex flex-col items-center gap-2 lg:gap-2.5">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px]"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class=" shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex flex-col items-center gap-2 lg:gap-2.5">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px]"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class=" shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white lg:bg-black rounded-[10px] lg:rounded-[28px] !w-[185px] lg:!w-[242px] !h-[288px] lg:!h-[362px] relative group !flex flex-col items-center gap-2 lg:gap-2.5">
+                <div class="absolute bg-white hidden lg:block rounded-[28px] w-[242px] h-[362px] lg:group-hover:h-[282px] duration-500 z-0"></div>
+                <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px]"
+                     src="./assets/img/PrdImages-pro.gif" alt="">
+                <div class=" shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[25px] lg:group-hover:rotate-1"></div>
+                <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                    بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                        <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] lg:group-hover:bg-white duration-300">
+                            <p class="text-[12px] font-bold text-white lg:group-hover:text-[#e10a0a] duration-300">%8</p>
+                        </span>
+                    <span>
+                            <div class="flex text-[#b9b9b9] lg:group-hover:text-white text-[12px] lg:text-[13px] font-normal gap-1">
+                                <p class="line-through">22,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                            <div class="flex text-[#e10b0b] lg:group-hover:text-white duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                <p>21,749,000</p>
+                                <span>تومان</span>
+                            </div>
+                        </span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+<section class="w-full mt-[15px]">
+    <div class="w-full lg:w-[1024px] xl:w-[1280px] mx-auto">
+        <div class="h-[60px] lg:h-[94px] flex flex-col justify-center items-center gap-2">
+            <h2 class="text-[20px] lg:text-[22px] font-normal">گوشی موبایل</h2>
+            <svg width="46" height="4" viewBox="0 0 46 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="46" y1="1.99609" y2="1.99609" stroke="#E10A0A" stroke-width="3"></line>
+            </svg>
+        </div>
+        <div class="swiper swiper-banner1 !h-[198px] lg:!h-[255px] xl:h-[275px] !px-[10px] lg:!px-0">
+            <div class="swiper-wrapper !flex !justify-between">
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-flag.jpeg"
+                        alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-medium.jpeg" alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-10.jpeg" alt=""></a>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="w-full h-[82px] hidden lg:block bg-[#f6f5f5] mt-[50px]"></div>
+<section class="w-full mt-[15px]">
+    <div class="w-full lg:w-[1024px] xl:w-[1280px] mx-auto">
+        <div class="h-[60px] lg:h-[94px] flex flex-col justify-center items-center gap-2">
+            <h2 class="text-[20px] lg:text-[22px] font-normal">صوتی و تصویری</h2>
+            <svg width="46" height="4" viewBox="0 0 46 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="46" y1="1.99609" y2="1.99609" stroke="#E10A0A" stroke-width="3"></line>
+            </svg>
+        </div>
+        <div class="swiper swiper-banner2 !h-[198px] lg:!h-[255px] xl:h-[275px] !px-[10px] lg:!px-0">
+            <div class="swiper-wrapper !flex !justify-between">
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-handfree.jpeg"
+                        alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-speak.jpeg" alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-jbl.jpeg"
+                        alt=""></a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="w-full mt-[20px] h-[240px] lg:h-[350px] px-[10px] lg:px-0">
+    <div class="w-full lg:w-[1024px] xl:w-[1280px] h-full mx-auto">
+        <img class="w-full h-full hidden lg:block" src="./assets/img/DESKTOPSECTIONBANNER-mobile1.png" alt="">
+        <img class="w-full h-full block lg:hidden" src="./assets/img/MOBILESECTIONBANNER-mobile.png" alt="">
+    </div>
+</section>
+<section class="w-full mt-[15px]">
+    <div class="w-full lg:w-[1024px] xl:w-[1280px] mx-auto">
+        <div class="h-[60px] lg:h-[94px] flex flex-col justify-center items-center gap-2">
+            <h2 class="text-[20px] lg:text-[22px] font-normal">کامپیوتر و لپ تاپ</h2>
+            <svg width="46" height="4" viewBox="0 0 46 4" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="46" y1="1.99609" y2="1.99609" stroke="#E10A0A" stroke-width="3"></line>
+            </svg>
+        </div>
+        <div class="swiper swiper-banner-computer !h-[198px] lg:!h-[255px] xl:h-[275px] !px-[10px] lg:!px-0">
+            <div class="swiper-wrapper !flex !justify-between">
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-gaming.jpeg" alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-office.jpeg" alt=""></a>
+                <a class="swiper-slide !w-[286px] lg:!w-[325px] xl:!w-[395px] !h-full" href="#"><img
+                        class="rounded-[15px] w-full h-full" src="./assets/img/DESKTOPSECTIONBANNER-student.jpeg"
+                        alt=""></a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="w-full h-auto mt-[30px]">
+    <div class="flex items-center justify-center gap-1">
+        <img src="./assets/img/red_title_wing.svg" alt="">
+        <h3 class="text-[20px] font-normal">محبوب ترین های لوازم جانبی</h3>
+        <img src="./assets/img/red_title_wing.svg" alt="">
+    </div>
+    <div class="w-full h-[335px] lg:h-[470px] mx-auto bg-[#f6f5f5] pt-[10px] lg:pt-[40px] mt-[25px] px-[10px] lg:px-0">
+        <div class="swiper swiper-card2 lg:w-[1024px] xl:w-[1280px] mx-auto h-full mt-[15px]">
+            <div class="swiper-wrapper">
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+                <a href="#"
+                   class="swiper-slide bg-white rounded-[10px] lg:rounded-[28px] !w-[181px] lg:!w-[240px] !h-[288px] lg:!h-[388px] relative group !flex !flex-col items-center gap-2 lg:gap-2.5 ">
+                    <img class="w-[136px] lg:w-[179px] h-[136px] lg:h-[179px] lg:group-hover:-mt-[15px] duration-500 z-10 mt-0 lg:mt-[35px] relative object-contain"
+                         src="./assets/img/PrdImages-pro.gif" alt="">
+                    <div class="shadow-product hidden lg:block h-[0px] w-[180px] duration-500 lg:group-hover:mt-[18px] lg:group-hover:h-[32px] lg:group-hover:rotate-1"></div>
+                    <p class="text-[13px] font-medium text-center z-10 px-[10px] line-clamp-2 mt-[15px] lg:mt-0">هدفون
+                        بلوتوثی اپل مدل AirPods Pro (2nd generation 2023)</p>
+                    <div class="flex w-full px-[10px] items-center justify-between z-10 mt-[20px]">
+                            <span class="w-[30px] h-[30px] rounded-full flex justify-center items-center bg-[#e10a0a] duration-300">
+                                <p class="text-[12px] font-bold text-white duration-300">%8</p>
+                            </span>
+                        <span>
+                                <div class="flex text-[#b9b9b9] text-[12px] lg:text-[13px] font-normal gap-1 ">
+                                    <p class="line-through">22,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                                <div class="flex text-[#e10b0b] duration-300 gap-1 text-[16px] lg:text-[20px] font-bold">
+                                    <p>21,749,000</p>
+                                    <span>تومان</span>
+                                </div>
+                            </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="bg-[#2a2a2a] h-auto">
+    <div class="lg:w-[1024px] xl:w-[1280px] mx-auto h-[110px] lg:h-[160px] flex justify-center items-center">
+        <div class="h-[52px] lg:h-[110px]">
+            <img class="hidden lg:block w-full h-full" src="./assets/img/bestSellsDesktop.png" alt="">
+            <img class="block lg:hidden w-full h-full object-cover" src="./assets/img/bestSellsMobile.png" alt="">
+        </div>
+    </div>
+    <div class="relative flex w-full justify-center">
+        <div class="absolute flex w-full flex-col items-center gap-[80px] ">
+            <div class="h-[32px] w-full bg-line_Product "></div>
+            <div class="h-[30px] w-full bg-line_Product opacity-90"></div>
+            <div class="h-[28px] w-full bg-line_Product opacity-80"></div>
+            <div class="h-[26px] w-full bg-line_Product opacity-70 hidden lg:block"></div>
+        </div>
+    </div>
+    <div class="swiper swiper-card3 lg:w-[1024px] xl:w-[1280px] mx-auto h-[300px] lg:h-[410px] !px-[10px] lg:!px-0">
+        <div class="swiper-wrapper !flex !justify-between">
+            <a href="#"
+               class="swiper-slide bg-white !w-[181px] lg:!w-[240px] !h-[278px] lg:!h-[388px] !flex !flex-col items-center rounded-[21px] relative">
+                <div class="relative w-[146px] lg:w-[200px] h-[146px] lg:h-[200px] lg:mt-4"><img class="w-full h-full"
+                                                                                                 src="./assets/img/PrdImages-515064d6-A05.jpeg"
+                                                                                                 alt=""></div>
+                <p class="line-clamp-2 text-[13px] font-medium px-[10px] text-center mt-[10px] lg:mt-[25px]">گوشی موبایل
+                    سامسونگ مدل Galaxy A05s 4G دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت</p>
+                <div class="w-full px-[15px] flex justify-between items-center mt-[20px] lg:mt-[40px]">
+                    <div class="w-[25px] lg:w-[34px] h-[25px] lg:h-[34px] bg-[#e10a0a] lg:text-[16px] text-[12px] font-bold lg:font-semibold text-white flex justify-center items-center rounded-full">
+                        <p>%11</p>
+                    </div>
+                    <div class="flex flex-col items-end">
+                        <p class="text-[14px] font-semibold text-[#a6a6a6] line-through">1,750,000 تومان</p>
+                        <p class="text-[18px] font-bold text-[#e10a0a]">1,560,000 تومان</p>
+                    </div>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white !w-[181px] lg:!w-[240px] !h-[278px] lg:!h-[388px] !flex !flex-col items-center rounded-[21px] relative">
+                <div class="relative w-[146px] lg:w-[200px] h-[146px] lg:h-[200px] lg:mt-4"><img class="w-full h-full"
+                                                                                                 src="./assets/img/PrdImages-515064d6-A05.jpeg"
+                                                                                                 alt=""></div>
+                <p class="line-clamp-2 text-[13px] font-medium px-[10px] text-center mt-[10px] lg:mt-[25px]">گوشی موبایل
+                    سامسونگ مدل Galaxy A05s 4G دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت</p>
+                <div class="w-full px-[15px] flex justify-between items-center mt-[20px] lg:mt-[40px]">
+                    <div class="w-[25px] lg:w-[34px] h-[25px] lg:h-[34px] bg-[#e10a0a] lg:text-[16px] text-[12px] font-bold lg:font-semibold text-white flex justify-center items-center rounded-full">
+                        <p>%11</p>
+                    </div>
+                    <div class="flex flex-col items-end">
+                        <p class="text-[14px] font-semibold text-[#a6a6a6] line-through">1,750,000 تومان</p>
+                        <p class="text-[18px] font-bold text-[#e10a0a]">1,560,000 تومان</p>
+                    </div>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white !w-[181px] lg:!w-[240px] !h-[278px] lg:!h-[388px] !flex !flex-col items-center rounded-[21px] relative">
+                <div class="relative w-[146px] lg:w-[200px] h-[146px] lg:h-[200px] lg:mt-4"><img class="w-full h-full"
+                                                                                                 src="./assets/img/PrdImages-515064d6-A05.jpeg"
+                                                                                                 alt=""></div>
+                <p class="line-clamp-2 text-[13px] font-medium px-[10px] text-center mt-[10px] lg:mt-[25px]">گوشی موبایل
+                    سامسونگ مدل Galaxy A05s 4G دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت</p>
+                <div class="w-full px-[15px] flex justify-between items-center mt-[20px] lg:mt-[40px]">
+                    <div class="w-[25px] lg:w-[34px] h-[25px] lg:h-[34px] bg-[#e10a0a] lg:text-[16px] text-[12px] font-bold lg:font-semibold text-white flex justify-center items-center rounded-full">
+                        <p>%11</p>
+                    </div>
+                    <div class="flex flex-col items-end">
+                        <p class="text-[14px] font-semibold text-[#a6a6a6] line-through">1,750,000 تومان</p>
+                        <p class="text-[18px] font-bold text-[#e10a0a]">1,560,000 تومان</p>
+                    </div>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white !w-[181px] lg:!w-[240px] !h-[278px] lg:!h-[388px] !flex !flex-col items-center rounded-[21px] relative">
+                <div class="relative w-[146px] lg:w-[200px] h-[146px] lg:h-[200px] lg:mt-4"><img class="w-full h-full"
+                                                                                                 src="./assets/img/PrdImages-515064d6-A05.jpeg"
+                                                                                                 alt=""></div>
+                <p class="line-clamp-2 text-[13px] font-medium px-[10px] text-center mt-[10px] lg:mt-[25px]">گوشی موبایل
+                    سامسونگ مدل Galaxy A05s 4G دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت</p>
+                <div class="w-full px-[15px] flex justify-between items-center mt-[20px] lg:mt-[40px]">
+                    <div class="w-[25px] lg:w-[34px] h-[25px] lg:h-[34px] bg-[#e10a0a] lg:text-[16px] text-[12px] font-bold lg:font-semibold text-white flex justify-center items-center rounded-full">
+                        <p>%11</p>
+                    </div>
+                    <div class="flex flex-col items-end">
+                        <p class="text-[14px] font-semibold text-[#a6a6a6] line-through">1,750,000 تومان</p>
+                        <p class="text-[18px] font-bold text-[#e10a0a]">1,560,000 تومان</p>
+                    </div>
+                </div>
+            </a>
+            <a href="#"
+               class="swiper-slide bg-white !w-[181px] lg:!w-[240px] !h-[278px] lg:!h-[388px] !flex !flex-col items-center rounded-[21px] relative">
+                <div class="relative w-[146px] lg:w-[200px] h-[146px] lg:h-[200px] lg:mt-4"><img class="w-full h-full"
+                                                                                                 src="./assets/img/PrdImages-515064d6-A05.jpeg"
+                                                                                                 alt=""></div>
+                <p class="line-clamp-2 text-[13px] font-medium px-[10px] text-center mt-[10px] lg:mt-[25px]">گوشی موبایل
+                    سامسونگ مدل Galaxy A05s 4G دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت</p>
+                <div class="w-full px-[15px] flex justify-between items-center mt-[20px] lg:mt-[40px]">
+                    <div class="w-[25px] lg:w-[34px] h-[25px] lg:h-[34px] bg-[#e10a0a] lg:text-[16px] text-[12px] font-bold lg:font-semibold text-white flex justify-center items-center rounded-full">
+                        <p>%11</p>
+                    </div>
+                    <div class="flex flex-col items-end">
+                        <p class="text-[14px] font-semibold text-[#a6a6a6] line-through">1,750,000 تومان</p>
+                        <p class="text-[18px] font-bold text-[#e10a0a]">1,560,000 تومان</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="flex justify-center w-full pb-4 z-50">
+        <div class="w-[252px] h-[48px] bg-[#e10a0a] rounded-[12px] text-white text-[14px]
+              font-medium flex justify-center items-center transition-all duration-300
+              hover:bg-[#c00a0a] hover:shadow-lg cursor-pointer">
+            <p>مشاهده همه</p>
+        </div>
+    </div>
+</section>
+<div class="w-full h-[155px] flex flex-col gap-[20px]">
+    <div class="h-[60px] flex items-center justify-center gap-3">
+        <h3 class="text-[20px] font-normal text-[#888888]">برندهای برتر</h3>
+    </div>
+    <div class="!w-full lg:!w-[1024px] xl:!w-[1280px] mx-auto overflow-hidden h-[51px] justify-center px-[10px] lg:px-0">
+        <div class="swiper !h-full swiper-title">
+            <div class="w-full !h-full !flex swiper-wrapper">
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-samsung.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-nokia.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-e4942181-Apple.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-san-disk.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-Anker.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-Razer.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-Promate.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-Jbl.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-xiaomi.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-harman.png">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-slide !w-[141px] !h-[50px] overflow-hidden rounded-[8px]  border border-white px-[10px]">
+                    <div class="relative mx-[20px] flex h-[50px] min-w-[120px] items-center justify-center">
+                        <div class="relative h-[40px] min-w-[120px]">
+                            <img alt="" loading="lazy" decoding="async" data-nimg="fill" class="px-4"
+                                 style="position: absolute; height: 100%; width: 100%; inset: 0px; object-fit: contain; color: transparent;"
+                                 sizes="120px" src="./assets/img/DESKTOPSECTIONBANNER-sony.png">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="lg:w-[1024px] xl:w-[1280px] mx-auto mb-[16px] flex w-full flex-col items-center text-text-40 mt-2 px-[10px] lg:px-0">
+    <div class="relative flex w-full flex-col items-center rounded-[16px] border border-[#e8eaed]">
+        <div id="text-box"
+             class="mb-[16px] mt-[16px] flex w-11/12 flex-col items-start overflow-hidden duration-75 h-[240px]">
+            <div class=" flex w-full flex-col items-start">
+                <h1 class="mt-[16px] text-[14px] font-semibold"> خرید گوشی</h1>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">خرید گوشی و خرید اینترنتی
+                    گوشی در این روزها، می‌تواند زمان زیادی از شما بگیرد. در هنگام خرید گوشی موبایل باید به نکات متعددی
+                    مانند<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">خرید گوشی موبایل</a>، امکانات گوشی موبایل، ضمانت گوشی موبایل و رجیستری گوشی موبایل در
+                    کنار اصالت فروشگاه موبایل دقت کرد. مهم‌‎ترین عامل اثرگذار در تصمیم گیری ما، قیمت روز گوشی موبایل
+                    می‌باشد. شما می‌توانید از طریق خرید اینترنتی گوشی از<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">فروشگاه اینترنتی موبایل<!-- --> </a> <!-- -->یا خرید حضوری از شعب وی‌جی‌نا اقدام به خرید
+                    گوشی سامسونگ، خرید گوشی شیائومی و سایر برندها کنید.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">فروشگاه اینترنتی موبایل</h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">خرید گوشی موبایل از فروشگاه
+                    اینترنتی موبایل، یکی از سریع‌ترین راه‌ها به شمار می‌آید. در زمان خرید اینترنتی گوشی موبایل، باید به
+                    نکاتی مانند نشان نماد الکترونیکی، پروتکل SSL و درگاه امن پرداخت فروشگاه اینترنتی توجه کنید. قبل از
+                    خرید موبایل، نظرات کاربران را بررسی کنید. این نظرات می‌تواند به شما درک بهتری از تجربه خرید دیگران و
+                    کیفیت سرویس‌دهی آن فروشگاه اینترنتی بدهد. مورد بعدی که می‌بایست به آن دقت شود اصالت کالای دیجیتال
+                    است.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">خرید اقساطی گوشی</h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">این‌ روزها خرید اقساطی گوشی
+                    به دلیل نوسان قیمت گوشی موبایل بهترین راه خرید گوشی محسوب می‌شود. وی‌جی‌نا با فراهم کردن امکان خرید
+                    قسطی گوشی موبایل، خرید قسطی لپ تاپ و سایر کالاهای دیجیتال، شرایطی آسان را برای خرید جدیدترین محصولات
+                    دیجیتال فراهم کرده است. شما می‌توانید به دو روش حضوری و آنلاین گوشی مورد نظر خود را به صورت قسطی
+                    خریداری نمایید. در روش آنلاین کافیست به صفحه ویژه<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">خرید قسطی کالای دیجیتال</a> <!-- -->وی‌جی‌نا و برای خرید حضوری گوشی موبایل کافیست به یکی
+                    از شعب وی‌جی‌نا مراجعه کنید تا خرید خود را در سریعترین زمان ممکن و با شرایطی آسان انجام دهید.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">خرید گوشی سامسونگ</h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">خرید گوشی سامسونگ</a> <!-- -->همیشه یکی از انتخاب‌های اول خریداران موبایل در ایران است.
+                    این محبوبیت به دلایل متعددی مثل به‌روزرسانی‌های نرم‌افزاری منظم گوشی‌های سامسونگ، امنیت و پشتیبانی
+                    قوی گوشی سامسونگ می‌باشد که خیال شما را تا سال‌ها راحت می‌کند. به‌عنوان مثال جدیدترین گوشی سامسونگ
+                    یعنی گلکسی اس ۲۴، گلکسی اس ۲۴ پلاس و گلکسی اس ۲۴ اولترا تا هفت سال پشتیبانی نرم‌افزاری دریافت خواهند
+                    کرد. اگر به‌دنبال خرید گوشی اقتصادی سامسونگ هستید یا انتخاب شما گوشی میان‌رده سامسونگ است و یا قصد
+                    خرید گوشی پرچمدار سامسونگ را دارید، وی‌جی‌نا خرید آنلاین گوشی موبایل سامسونگ و خرید حضوری گوشی
+                    موبایل سامسونگ را برای شما با قیمت مناسب و ضمانت معتبر فراهم کرده است.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">خرید گوشی شیائومی<!-- --> </h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">شیائومی برندی است که کار
+                    خود را در چین آغاز کرد و خیلی زود به یکی از غول‌های تکنولوژی در دنیا تبدیل شد. گوشی‌ شیائومی همیشه
+                    به مناسب بودن قیمت معروف بوده‌ و خریداران معمولا برای خرید گوشی هوشمند با امکانات خوب و قیمت مناسب
+                    به سراغ این برند می‌روند؛ اما شیائومی تنها گوشی اقتصادی یا گوشی ارزان قیمت تولید نمی‌کند. چند سالی
+                    است که به گوشی های شیائومی، گوشی‌ پرچمدار نیز اضافه شده است تا این برند به رقیبی جدی برای گوشی آیفون
+                    و گوشی سری اس سامسونگ تبدیل شود.<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">قیمت گوشی شیائومی</a> <!-- -->همانند سایر مدل‌ها در وی‌جی‌نا همواره به‌روز است و شما
+                    می‌توانید مدل دلخواه خود را با گارانتی ۱۸ ماهه معتبر خریداری کنید.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">خرید گوشی اپل </h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">شرکت اپل با ورود به دنیای
+                    تلفن‌های همراه، معنای گوشی هوشمند را برای همه تعریف کرد. از سال ۲۰۰۷ که اولین آیفون معرفی شد، هر
+                    ساله کمپانی‌های بزرگ منتظر رونمایی آیفون جدید هستند تا قابلیت‌های جدید این گوشی را بررسی و مدلی قابل
+                    رقابتی را به بازار عرضه کنند.<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">قیمت گوشی آیفون<!-- --> </a> <!-- -->همیشه از سایر برندها بالاتر بوده اما طرفدارانش
+                    معمولا تا سال‌ها به آن وفادار می‌مانند. از لیست قیمت آیفون در فروشگاه اینترنتی وی‌جی‌نا می‌توانید
+                    انواع گوشی آیفون از مدل‌های آیفون ۱۳ ، آیفون 13 پرو ، آیفون ۱۳ پرومکس گرفته تا آیفون SE را مشاهده
+                    کنید و با خیالی راحت از رجیستری آیفون و همینطور ۱۸ ماه ضمانت، آیفون مورد نظر خود را سفارش دهید.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start"><h2
+                    class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">خرید گوشی هواوی </h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">هواوی در طول سال‌های فعالیت
+                    خود ثابت کرده است که یکی از نوآوران عرصه تکنولوژی به حساب می‌آید. کاربران گوشی های هواوی می‌دانند که
+                    این برند حساسیت ویژه‌ای روی دوربین گوشی های خود دارد. فرقی نمی‌کند شما گوشی اقتصادی هواوی را داشته
+                    باشید یا گوشی میان رده هوآوی یا گوشی پرچمدار هواوی، همیشه می‌توانید از دوربین باکیفیت گوشی خود لذت
+                    ببرید.<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">قیمت گوشی هواوی</a> <!-- -->را همیشه می‌توانید از صفحه گوشی هواوی در سایت وی‌جی‌نا
+                    مشاهده و با ضمانت معتبر بخرید.</p>
+            </div>
+            <div class=" flex w-full flex-col items-start">
+                <h2 class="mt-[16px] text-[19px] lg:text-[14px] font-semibold">فروشگاه موبایل، کالای دیجیتال و لوازم
+                    جانبی وی‌جی‌نا</h2>
+                <p class="mt-[8px] text-[14px] font-normal leading-[30px] lg:leading-[27px]">فروشگاه اینترنتی وی‌جی‌نا،
+                    اولین و بزرگترین فروشگاه اینترنتی و حضوری کالای دیجیتال در ایران است. از خرید گوشی موبایل یا خرید لپ
+                    ‌تاپ تا خرید اسپیکر یا خرید ساعت هوشمند را می‌توانید از فروشگاه اینترنتی وی‌جی‌نا انجام دهید.
+                    وی‌جی‌نا علاوه بر فروشگاه اینترنتی، امکان خرید حضوری از شعب خود (۱۰ شعبه در کشور) را فراهم کرده است.
+                    شما می‌توانید از یکی از دو روش ذکر شده انواع گوشی‌های سامسونگ، شیائومی، اپل، نوکیا، انواع تبلت،
+                    انواع لپتاپ، انواع<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">هدفون و هندزفری<!-- --> </a>، انواع<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">ساعت هوشمند<!-- --> </a>، انواع<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">تلویزیون<!-- --> </a>، انواع<!-- -->
+                    <a target="_blank" class="text-[#0085ff] underline underline-offset-4" rel="noopener noreferrer"
+                       href="#">اسپیکر<!-- --> </a> <!-- -->و<!-- --> <a target="_blank"
+                                                                         class="text-[#0085ff] underline underline-offset-4"
+                                                                         rel="noopener noreferrer" href="#">ساندبار
+                        <!-- --> </a>، گجت‌های هوشمند و سایر کالاهای دیجیتال را با بهترین قیمت و معتبر ترین گارانتی
+                    خریداری کنید. همچنین اگر قصد خرید اینترنتی را دارید می‌توانید تمامی کالاهای دیجیتال را در هر ساعتی
+                    از شبانه‌روز و با ارسال سریع از سایت وی‌جی‌نا سفارش دهید.</p>
+            </div>
+        </div>
+        <div id="shadow1"
+             class="absolute bottom-[16px] z-10 flex  w-full select-none flex-row items-end justify-start gap-[4px] px-[56px] text-[14px] duration-75 h-[140px] gradient-active text-[#0085ff]">
+            <div id="show-all" class="flex items-center cursor-pointer">
+                <span class="h-[20px] cursor-pointer font-semibold">مشاهده بیشتر</span>
+                <span id="show-svg" class="h-[20px]  duration-75 -rotate-180 text-[#0085ff] "></span>
+            </div>
+
+            <span class="rotate-180">
+                                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                                     xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M4 10L8 6L12 10" stroke="currentColor" stroke-width="1.5"
+                                                          stroke-linecap="round" stroke-linejoin="round"></path>
+                                                </svg>
+                                            </span>
+            </span>
+        </div>
+    </div>
+</div>
+<div class="hidden lg:block w-full  ">
+    <div class=" flex w-full flex-col items-center border-[#eef0f2] border-t pt-[16px]">
+        <div class=""></div>
+        <div class="lg:w-[1024px] xl:w-[1280px] mx-auto flex w-full flex-col justify-around gap-[20px] px-[10px]">
+            <div>
+                <a href="#" class="text-red-primary lg:font-semibold">
+                    هگمتا وب
+                </a>
+            </div>
+            <div class="flex w-full justify-between">
+                <div class="flex flex-col gap-2 text-[12px] font-medium text-semi_dark"><p
+                        class="mb-2 text-[14px] font-bold">درباره‌ی هگمتا وب</p>
+                    <a class="transition hover:text-red-600" href="/contact-us">
+                        <p> تماس با ما </p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/about-us">
+                        <p> درباره‌ی ما </p></a>
+                    <a class="transition hover:text-red-600" href="/mag">
+                        <p>مجله‌ی هگمتا وب </p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/stores">
+                        <p>شعب</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/terms-and-conditions">
+                        <p>شرایط و قوانین</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/installment">
+                        <p>خرید اقساطی</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="https://career.dgland.com/">
+                        <p>فرصت های شغلی</p>
+                    </a>
+                </div>
+                <div class="flex flex-col gap-2 text-[12px] font-medium text-semi_dark">
+                    <p class="mb-2 text-[14px] font-bold">خدمات مشتریان</p>
+                    <a href="/faq" class="transition hover:text-red-600"><p>پرسش‌های متداول</p>
+                    </a>
+                    <a href="/purchase-guide" class="transition hover:text-red-600">
+                        <p>راهنمای خرید</p>
+                    </a>
+                    <a href="/return-back-product" class="transition hover:text-red-600">
+                        <p>شرایط بازگشت کالا</p>
+                    </a>
+                    <a href="/complaint" class="transition hover:text-red-600">
+                        <p>ثبت شکایات </p>
+                    </a>
+                    <a href="/privacy" class="transition hover:text-red-600"><p>حریم خصوصی</p>
+                    </a>
+                </div>
+                <div class="flex flex-col gap-2 text-[12px] font-medium text-semi_dark">
+                    <p class="mb-2 text-[14px] font-bold">دسته‌بندی‌های پربازدید</p>
+                    <a class="transition hover:text-red-600" href="/categories/mobile-phones">
+                        <p>گوشی موبایل</p>
+                    </a>
+                    <a  class="transition hover:text-red-600" href="/categories/laptop">
+                        <p>لپتاپ</p>
+                    </a>
+                    <a class="transition hover:text-red-600"href="/categories/headphone"><p>هدفون و هندزفری</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/categories/speaker">
+                        <p>اسپیکر و بلندگو</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/categories/smart-watch">
+                        <p>ساعت هوشمند</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/categories/storage">
+                        <p>تجهیزات ذخیره سازی</p>
+                    </a>
+                    <a class="transition hover:text-red-600" href="/categories/powerbank">
+                        <p>شارژر و پاوربانک</p>
+                    </a>
+                </div>
+                <div class="flex flex-col gap-2 text-[12px] font-medium text-semi_dark">
+                    <p class="mb-2 text-[14px] font-bold">ساعت پاسخگویی</p>
+                    <p>۷ روز هفته از ساعت ۹ الی ۲۰</p>
+                    <div class="flex flex-col">
+                        <a class="flex items-center gap-1" href="tel:02192001038">
+                            <svg width="25" height="25" viewBox="0 0 31 33" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3.81738 12.2475C3.81738 6.54254 8.86556 1.91504 15.0891 1.91504"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                                <path d="M5.69656 22.1614C5.69656 22.9107 5.14633 23.5188 4.46838 23.5188H4.27678C3.34828 23.5188 1 21.0755 1 19.8973V15.8686C1 14.6958 3.34828 12.2471 4.27678 12.2471H4.46838C5.14633 12.2471 5.69656 12.8552 5.69656 13.6045V22.1614V22.1614Z"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                                <path d="M25.4223 12.2475C25.4223 6.54254 20.7948 1.91504 15.0898 1.91504"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                                <path d="M24.4824 22.5801C23.4116 25.6833 20.9696 28.126 17.9072 29.1553"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                                <path d="M16.0267 31.0336H13.2145C12.1726 31.0336 11.333 30.1903 11.333 29.155C11.333 28.1147 12.1777 27.2764 13.2145 27.2764H16.0267C17.0686 27.2764 17.9082 28.1197 17.9082 29.155C17.9082 30.1903 17.0635 31.0336 16.0267 31.0336Z"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                                <path d="M23.543 22.1614C23.543 22.9107 24.2032 23.5188 25.0168 23.5188H25.2467C26.3609 23.5188 29.1788 21.0755 29.1788 19.8973V15.8686C29.1788 14.6958 26.3609 12.2471 25.2467 12.2471H25.0168C24.2032 12.2471 23.543 12.8552 23.543 13.6045V22.1614Z"
+                                      stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                            </svg>
+                            <div class="flex flex-col">
+                                <div class="font-bold text-text-40">تلفن امور مشتریان</div>
+                                <span class="font-bold text-text-40">۰۹۳۶۴۵۸۴۸۰۲</span>
+                            </div>
+                        </a>
+                        <a class="flex items-center gap-1" href="#">
+                            <svg width="25" height="25" viewBox="0 0 28 28" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.9997 18.6654C16.577 18.6654 18.6663 16.576 18.6663 13.9987C18.6663 11.4214 16.577 9.33203 13.9997 9.33203C11.4223 9.33203 9.33301 11.4214 9.33301 13.9987C9.33301 16.576 11.4223 18.6654 13.9997 18.6654Z"
+                                      stroke="#E10A0A" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round"></path>
+                                <path d="M18.6664 9.33521V15.1685C18.6664 16.0968 19.0351 16.987 19.6915 17.6434C20.3479 18.2998 21.2381 18.6685 22.1664 18.6685C23.0946 18.6685 23.9849 18.2998 24.6412 17.6434C25.2976 16.987 25.6664 16.0968 25.6664 15.1685V14.0019C25.6662 11.3687 24.7753 8.8131 23.1385 6.7505C21.5017 4.6879 19.2153 3.23964 16.6511 2.64123C14.0869 2.04281 11.3956 2.32943 9.01493 3.45448C6.63424 4.57952 4.70415 6.47683 3.53849 8.83789C2.37282 11.199 2.04015 13.8849 2.59455 16.459C3.14895 19.0331 4.55782 21.344 6.59209 23.0159C8.62635 24.6877 11.1664 25.6223 13.7991 25.6676C16.4318 25.7128 19.0025 24.8662 21.093 23.2652"
+                                      stroke="#E10A0A" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round"></path>
+                            </svg>
+                            <div class="flex flex-col items-start">
+                                <div class="font-bold text-text-40">روابط عمومی</div>
+                                <span class="font-bold text-text-40">ali.mostafavi7280@gmail.com</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-5 text-[12px] font-medium text-semi_dark">
+                    <p class="text-[14px] font-bold">ما را دنبال کنید</p>
+                    <div class="flex gap-5">
+                        <a title="instagram" target="_blank" href="#"
+                           rel="noopener noreferrer">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_691_8483)">
+                                    <path d="M12.1641 2.13232C15.3246 2.13232 15.6991 2.14434 16.9465 2.20167C18.1005 2.25438 18.7275 2.44671 19.1445 2.60946C19.6965 2.82398 20.0914 3.08105 20.5056 3.4953C20.9199 3.90956 21.176 4.30348 21.3906 4.85644C21.5524 5.27347 21.7456 5.90041 21.7984 7.05441C21.8557 8.30273 21.8677 8.67723 21.8677 11.8369C21.8677 14.9965 21.8557 15.3719 21.7984 16.6193C21.7456 17.7733 21.5533 18.4003 21.3906 18.8173C21.176 19.3693 20.919 19.7642 20.5056 20.1784C20.0914 20.5927 19.6975 20.8488 19.1445 21.0634C18.7275 21.2252 18.1005 21.4184 16.9465 21.4712C15.6982 21.5285 15.3246 21.5405 12.1641 21.5405C9.00351 21.5405 8.62901 21.5285 7.38161 21.4712C6.22761 21.4184 5.60067 21.2261 5.18364 21.0634C4.6316 20.8488 4.23676 20.5918 3.8225 20.1784C3.40825 19.7642 3.15211 19.3703 2.93758 18.8173C2.77576 18.4003 2.5825 17.7733 2.5298 16.6193C2.47247 15.371 2.46045 14.9965 2.46045 11.8369C2.46045 8.67723 2.47247 8.30181 2.5298 7.05441C2.5825 5.90041 2.77484 5.27347 2.93758 4.85644C3.15211 4.3044 3.40917 3.90956 3.8225 3.4953C4.23584 3.08105 4.63068 2.82491 5.18364 2.60946C5.60067 2.44764 6.22761 2.25438 7.38161 2.20167C8.62901 2.14434 9.00351 2.13232 12.1641 2.13232ZM12.1641 0C8.94987 0 8.54671 0.0138703 7.28452 0.0712006C6.02418 0.128531 5.16422 0.329187 4.4106 0.621387C3.63202 0.923759 2.9718 1.32877 2.31435 1.98622C1.6569 2.64367 1.25188 3.30482 0.949512 4.0834C0.657312 4.83609 0.456656 5.69605 0.399326 6.95639C0.341995 8.21859 0.328125 8.62175 0.328125 11.8359C0.328125 15.0501 0.341995 15.4533 0.399326 16.7155C0.456656 17.9749 0.657312 18.8358 0.949512 19.5885C1.25188 20.3671 1.6569 21.0273 2.31435 21.6848C2.97272 22.3431 3.63202 22.7472 4.4106 23.0496C5.1633 23.3418 6.02418 23.5424 7.28359 23.5998C8.54671 23.658 8.94987 23.6719 12.1641 23.6719C15.3783 23.6719 15.7814 23.658 17.0436 23.6007C18.303 23.5434 19.1639 23.3427 19.9166 23.0505C20.6952 22.7481 21.3554 22.3431 22.0129 21.6857C22.6713 21.0273 23.0753 20.368 23.3777 19.5894C23.6699 18.8367 23.8706 17.9758 23.9279 16.7164C23.9852 15.4542 23.9991 15.0511 23.9991 11.8369C23.9991 8.62267 23.9852 8.21951 23.9279 6.95732C23.8706 5.6979 23.6699 4.83702 23.3777 4.08433C23.0753 3.30574 22.6703 2.64552 22.0129 1.98807C21.3554 1.33062 20.6952 0.923759 19.9166 0.621387C19.1639 0.329187 18.303 0.128531 17.0436 0.0712006C15.7814 0.0138703 15.3783 0 12.1641 0ZM12.1641 5.758C8.80747 5.758 6.08613 8.47935 6.08613 11.8359C6.08613 15.1925 8.80747 17.9139 12.1641 17.9139C15.5207 17.9139 18.242 15.1925 18.242 11.8359C18.242 8.47935 15.5207 5.758 12.1641 5.758ZM12.1641 15.7816C9.98552 15.7816 8.21845 14.0154 8.21845 11.8359C8.21845 9.65647 9.9846 7.89032 12.1641 7.89032C14.3436 7.89032 16.1097 9.65647 16.1097 11.8359C16.1097 14.0154 14.3426 15.7816 12.1641 15.7816ZM19.9028 5.51759C19.9028 6.30172 19.2666 6.9379 18.4824 6.9379C17.6983 6.9379 17.0621 6.30172 17.0621 5.51759C17.0621 4.73345 17.6983 4.09727 18.4824 4.09727C19.2666 4.09727 19.9028 4.73345 19.9028 5.51759Z"
+                                          fill="#888888"></path>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_691_8483">
+                                        <rect width="23.6719" height="23.6719" fill="white"
+                                              transform="translate(0.328125)"></rect>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </a>
+
+                        <a class="scale-110" title="instagram" target="_blank" href="#"
+                               rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g id="Group">
+                                <path id="Vector"
+                                      d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47716 15.5228 0 10 0C4.47716 0 0 4.47716 0 10C0 15.5228 4.47716 20 10 20Z"
+                                      fill="#888888"></path>
+                                <path id="Vector_2"
+                                      d="M4.28626 9.78092C4.28626 9.78092 9.23975 7.67354 10.9577 6.93148C11.6163 6.63468 13.8496 5.68484 13.8496 5.68484C13.8496 5.68484 14.8804 5.26932 14.7945 6.27848C14.7659 6.69404 14.5368 8.14842 14.3078 9.72156C13.9642 11.9477 13.5919 14.3816 13.5919 14.3816C13.5919 14.3816 13.5347 15.0643 13.0479 15.183C12.5612 15.3017 11.7594 14.7675 11.6163 14.6487C11.5017 14.5597 9.46881 13.224 8.72435 12.571C8.52392 12.3929 8.29487 12.0368 8.75297 11.6212C9.78377 10.6417 11.015 9.42476 11.7594 8.65304C12.103 8.29684 12.4466 7.46576 11.015 8.47492C8.98205 9.92934 6.97775 11.2947 6.97775 11.2947C6.97775 11.2947 6.51961 11.5915 5.66064 11.3244C4.80162 11.0573 3.79947 10.7011 3.79947 10.7011C3.79947 10.7011 3.11232 10.2558 4.28626 9.78092Z"
+                                      fill="white"></path>
+                            </g>
+                        </svg>
+                    </a>
+                        <a title="linkedin" target="_blank" href="#"
+                           rel="noopener noreferrer">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 1.69573C0 0.759694 0.776688 0 1.73424 0H21.73C22.6879 0 23.4642 0.759694 23.4642 1.69573V21.9765C23.4642 22.9128 22.6879 23.6719 21.73 23.6719H1.73424C0.776688 23.6719 0 22.9128 0 21.9768V1.69542V1.69573Z"
+                                      fill="#888888"></path>
+                                <path d="M7.09335 19.7258V9.07772H3.53231V19.7258H7.09366H7.09335ZM5.31345 7.62417C6.55502 7.62417 7.32797 6.80647 7.32797 5.78465C7.30463 4.73964 6.55502 3.94482 5.33709 3.94482C4.11824 3.94482 3.32227 4.73964 3.32227 5.78465C3.32227 6.80647 4.0949 7.62417 5.29011 7.62417H5.31314H5.31345ZM9.0643 19.7258H12.625V13.7801C12.625 13.4622 12.6484 13.1437 12.7423 12.9167C12.9997 12.2805 13.5856 11.6221 14.5695 11.6221C15.8578 11.6221 16.3734 12.5984 16.3734 14.03V19.7258H19.9341V13.6205C19.9341 10.35 18.1776 8.82815 15.8348 8.82815C13.9139 8.82815 13.0703 9.89512 12.6017 10.6219H12.6253V9.07803H9.06461C9.11098 10.077 9.0643 19.7261 9.0643 19.7261V19.7258Z"
+                                      fill="white"></path>
+                            </svg>
+                        </a>
+                        <a title="aparat" href="#" target="_blank"
+                           rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25px" height="25px" viewBox="0 0 24 24"
+                                 version="1.1">
+                                <g id="surface1">
+                                    <path fill="#888888"
+                                          d="M 7.359375 2.367188 C 7.21875 2.40625 6.921875 2.527344 6.703125 2.632812 C 6.164062 2.898438 5.625 3.425781 5.375 3.9375 C 5.234375 4.21875 4.929688 5.230469 4.71875 6.097656 C 4.695312 6.1875 4.871094 6.039062 5.359375 5.554688 C 6.324219 4.589844 7.242188 3.976562 8.429688 3.492188 C 8.957031 3.277344 9.992188 2.984375 10.445312 2.925781 C 10.578125 2.90625 10.683594 2.882812 10.667969 2.875 C 10.660156 2.863281 10.21875 2.738281 9.695312 2.59375 C 8.839844 2.363281 8.679688 2.335938 8.179688 2.316406 C 7.777344 2.300781 7.542969 2.316406 7.359375 2.367188 Z M 7.359375 2.367188 "></path>
+                                    <path fill="#888888"
+                                          d="M 11.195312 3.613281 C 10.21875 3.707031 9.257812 3.980469 8.34375 4.410156 C 5.765625 5.640625 4.007812 8 3.585938 10.808594 C 3.496094 11.410156 3.496094 12.636719 3.585938 13.238281 C 4.007812 16.046875 5.765625 18.40625 8.34375 19.636719 C 11.085938 20.9375 14.277344 20.703125 16.804688 19.007812 C 18.707031 17.734375 19.953125 15.839844 20.421875 13.523438 C 20.546875 12.917969 20.546875 11.128906 20.421875 10.523438 C 19.953125 8.207031 18.707031 6.3125 16.804688 5.039062 C 15.148438 3.929688 13.164062 3.425781 11.195312 3.613281 Z M 10.085938 5.910156 C 11.40625 6.183594 12.261719 7.546875 11.929688 8.835938 C 11.460938 10.636719 9.195312 11.25 7.878906 9.933594 C 6.933594 8.984375 6.9375 7.539062 7.894531 6.582031 C 8.5 5.980469 9.277344 5.742188 10.085938 5.910156 Z M 16.28125 7.101562 C 17.367188 7.382812 18.09375 8.300781 18.09375 9.394531 C 18.09375 10.101562 17.890625 10.609375 17.414062 11.085938 C 17.085938 11.414062 16.6875 11.640625 16.261719 11.742188 C 15.671875 11.878906 15.171875 11.816406 14.597656 11.53125 C 13.660156 11.070312 13.121094 9.992188 13.328125 8.996094 C 13.433594 8.46875 13.613281 8.136719 13.992188 7.753906 C 14.484375 7.261719 14.992188 7.046875 15.679688 7.035156 C 15.863281 7.03125 16.132812 7.0625 16.28125 7.101562 Z M 12.453125 11.152344 C 12.8125 11.335938 13.03125 11.675781 13.03125 12.050781 C 13.03125 12.863281 12.242188 13.359375 11.507812 13.011719 C 11.230469 12.886719 11.148438 12.796875 11.019531 12.515625 C 10.609375 11.609375 11.574219 10.695312 12.453125 11.152344 Z M 8.816406 12.28125 C 8.957031 12.304688 9.242188 12.414062 9.449219 12.515625 C 10.386719 12.976562 10.925781 14.054688 10.71875 15.050781 C 10.613281 15.578125 10.433594 15.910156 10.054688 16.292969 C 9.285156 17.066406 8.210938 17.234375 7.226562 16.738281 C 5.96875 16.101562 5.550781 14.445312 6.355469 13.273438 C 6.894531 12.5 7.867188 12.109375 8.816406 12.28125 Z M 15.066406 13.480469 C 16.296875 13.800781 17.082031 15.042969 16.824219 16.273438 C 16.6875 16.917969 16.128906 17.648438 15.5625 17.921875 C 14.59375 18.390625 13.492188 18.214844 12.765625 17.488281 C 11.8125 16.542969 11.808594 15.050781 12.75 14.109375 C 13.351562 13.515625 14.246094 13.269531 15.066406 13.480469 Z M 15.066406 13.480469 "></path>
+                                    <path fill="#888888"
+                                          d="M 17.671875 4.726562 C 17.671875 4.742188 17.765625 4.828125 17.882812 4.914062 C 18.417969 5.316406 19.238281 6.21875 19.734375 6.964844 C 20.414062 7.972656 20.949219 9.320312 21.140625 10.539062 C 21.171875 10.726562 21.207031 10.871094 21.21875 10.859375 C 21.230469 10.847656 21.375 10.328125 21.542969 9.699219 C 21.804688 8.695312 21.84375 8.503906 21.84375 8.132812 C 21.84375 7.304688 21.539062 6.578125 20.953125 5.996094 C 20.480469 5.53125 20.058594 5.320312 19.054688 5.0625 C 18.640625 4.953125 18.164062 4.828125 17.992188 4.78125 C 17.8125 4.734375 17.671875 4.707031 17.671875 4.726562 Z M 17.671875 4.726562 "></path>
+                                    <path fill="#888888"
+                                          d="M 2.71875 13.515625 C 2.71875 13.53125 2.601562 13.984375 2.460938 14.515625 C 2.242188 15.355469 2.203125 15.546875 2.203125 15.914062 C 2.203125 16.742188 2.507812 17.46875 3.089844 18.046875 C 3.589844 18.539062 3.929688 18.703125 5.164062 19.03125 C 5.714844 19.175781 6.171875 19.289062 6.183594 19.285156 C 6.191406 19.273438 6.140625 19.21875 6.066406 19.164062 C 5.804688 18.960938 4.953125 18.113281 4.671875 17.765625 C 3.816406 16.710938 3.148438 15.3125 2.859375 13.988281 C 2.773438 13.589844 2.71875 13.40625 2.71875 13.515625 Z M 2.71875 13.515625 "></path>
+                                    <path fill="#888888"
+                                          d="M 19.195312 17.816406 C 19.09375 17.953125 18.816406 18.257812 18.582031 18.496094 C 17.304688 19.777344 15.632812 20.6875 13.875 21.046875 C 13.609375 21.097656 13.378906 21.15625 13.367188 21.164062 C 13.351562 21.183594 13.34375 21.183594 14.4375 21.472656 C 15.875 21.859375 16.457031 21.847656 17.335938 21.417969 C 17.980469 21.097656 18.558594 20.484375 18.792969 19.847656 C 18.914062 19.53125 19.414062 17.671875 19.398438 17.617188 C 19.386719 17.59375 19.296875 17.6875 19.195312 17.816406 Z M 19.195312 17.816406 "></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="lg:w-[1024px] xl:w-[1280px] mx-auto my-4 flex w-full flex-row items-center gap-[40px]">
+            <div class=" flex  flex-col items-start gap-[10px] px-[10px]">
+                <div class="flex gap-[6px]">
+                    <span class="text-dark_grey">فروشگاه اینترنتی</span>
+                    <span class="text-[#e63434]">هگمتا وب</span>
+                </div>
+                <div class="text-justify text-[11px] text-semi_dark">فروشگاه اینترنتی هگمتا وب به طور رسمی در فروردین
+                    ماه ۹۹ با توجه به رشد روزافزون خدمات اینترنتی و دنیای تکنولوژی در جهان امروز و نیاز به کالاهای
+                    دیجیتال تاسیس شد. هدف این فروشگاه اینترنتی خدمت‌رسانی و تامین جدیدترین مدل‌ها از معتبرترین برند‌های
+                    کالای دیجیتال ، لوازم خانگی و سرگرمی است.
+                </div>
+            </div>
+            <div class=" flex w-full flex-row justify-center gap-[20px] px-[10px]">
+                <div class="relative h-[80px] w-[80px]">
+                    <a referrerpolicy="origin" target="_blank"
+                       href="https://trustseal.enamad.ir/?id=156283&amp;Code=0RwHrwPvH32n1YTir9mFpdwh7mDeqXrI">
+                        <img referrerpolicy="origin" src="./assets/img/logo.png" alt="" style="cursor: pointer;">
+                    </a>
+                </div>
+                <div>
+                    <img referrerpolicy="origin" id="rgvjesgtjxlzjzpeapfurgvj"
+                         style="cursor: pointer; width: 80px; height: 80px; object-fit: contain;" alt="samandehi"
+                         src="./assets/img/samandehi.webp">
+                </div>
+            </div>
+        </div>
+        <div class="mt-[23px] w-full border-[#eef0f2] border-t px-[10px] ">
+            <div class="lg:w-[1024px] xl:w-[1280px] mx-auto flex w-full ">
+                <div class="flex w-full flex-row items-center justify-between py-[10px] text-[12px] font-light text-dark_grey">
+                    <div>© کلیه حقوق این وب سایت متعلق به هگمتا وب است.</div>
+                    <div dir="ltr">© Copyright 2025 hegmata-web.com</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class=" block lg:hidden w-full">
+    <div class=" flex w-full flex-col items-center border-[#ebedf0] border-t pb-[80px] px-[10px] lg:px-0">
+        <div class=""></div>
+        <div class="flex flex-col gap-2 text-[12px] font-medium text-semi_dark"></div>
+        <div class="container mx-auto flex w-full flex-col items-center gap-[20px] p-[10px] font-medium">
+            <div class="flex w-full flex-col flex-wrap items-center gap-[10px] font-medium">
+                <div class="flex gap-1">
+                    <div class=" font-medium text-red-primary">همراه شما هستیم.</div>
+                    <div class="text-semi_dark">با ما در ارتباط باشید...</div>
+                </div>
+                <div class="font-light text-text-40">
+                    <p>۷ روز هفته از ساعت ۹ الی ۲۰</p>
+                </div>
+            </div>
+            <div class="flex gap-2 text-[12px] font-medium text-semi_dark">
+                <a class="flex items-center gap-1" href="tel:021-41016">
+                    <svg width="25" height="25" viewBox="0 0 31 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3.81738 12.2475C3.81738 6.54254 8.86556 1.91504 15.0891 1.91504" stroke="#E10A0A"
+                              stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M5.69656 22.1614C5.69656 22.9107 5.14633 23.5188 4.46838 23.5188H4.27678C3.34828 23.5188 1 21.0755 1 19.8973V15.8686C1 14.6958 3.34828 12.2471 4.27678 12.2471H4.46838C5.14633 12.2471 5.69656 12.8552 5.69656 13.6045V22.1614V22.1614Z"
+                              stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M25.4223 12.2475C25.4223 6.54254 20.7948 1.91504 15.0898 1.91504" stroke="#E10A0A"
+                              stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M24.4824 22.5801C23.4116 25.6833 20.9696 28.126 17.9072 29.1553" stroke="#E10A0A"
+                              stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M16.0267 31.0336H13.2145C12.1726 31.0336 11.333 30.1903 11.333 29.155C11.333 28.1147 12.1777 27.2764 13.2145 27.2764H16.0267C17.0686 27.2764 17.9082 28.1197 17.9082 29.155C17.9082 30.1903 17.0635 31.0336 16.0267 31.0336Z"
+                              stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                        <path d="M23.543 22.1614C23.543 22.9107 24.2032 23.5188 25.0168 23.5188H25.2467C26.3609 23.5188 29.1788 21.0755 29.1788 19.8973V15.8686C29.1788 14.6958 26.3609 12.2471 25.2467 12.2471H25.0168C24.2032 12.2471 23.543 12.8552 23.543 13.6045V22.1614Z"
+                              stroke="#E10A0A" stroke-width="2" stroke-miterlimit="10"></path>
+                    </svg>
+                    <div class="flex flex-col">
+                        <div class="font-bold text-text-30">تلفن امور مشتریان</div>
+                        <span class="font-bold text-text-40">۰۹۳۶۴۵۸۴۸۰۲</span>
+                    </div>
+                </a>
+                <a class="flex items-center gap-1" href="mailto:info@vgna.com">
+                    <svg width="25" height="25" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.9997 18.6654C16.577 18.6654 18.6663 16.576 18.6663 13.9987C18.6663 11.4214 16.577 9.33203 13.9997 9.33203C11.4223 9.33203 9.33301 11.4214 9.33301 13.9987C9.33301 16.576 11.4223 18.6654 13.9997 18.6654Z"
+                              stroke="#E10A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M18.6664 9.33521V15.1685C18.6664 16.0968 19.0351 16.987 19.6915 17.6434C20.3479 18.2998 21.2381 18.6685 22.1664 18.6685C23.0946 18.6685 23.9849 18.2998 24.6412 17.6434C25.2976 16.987 25.6664 16.0968 25.6664 15.1685V14.0019C25.6662 11.3687 24.7753 8.8131 23.1385 6.7505C21.5017 4.6879 19.2153 3.23964 16.6511 2.64123C14.0869 2.04281 11.3956 2.32943 9.01493 3.45448C6.63424 4.57952 4.70415 6.47683 3.53849 8.83789C2.37282 11.199 2.04015 13.8849 2.59455 16.459C3.14895 19.0331 4.55782 21.344 6.59209 23.0159C8.62635 24.6877 11.1664 25.6223 13.7991 25.6676C16.4318 25.7128 19.0025 24.8662 21.093 23.2652"
+                              stroke="#E10A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <div class="flex flex-col items-start">
+                        <div class="font-bold text-text-30">روابط عمومی</div>
+                        <span class="font-bold text-text-40">ali.mostafavi7280@gmail.com</span>
+                    </div>
+                </a>
+            </div>
+            <div class="container mx-auto mt-[26px] flex w-full flex-wrap justify-around gap-[20px]">
+                <img alt="" loading="lazy" width="59" height="60" decoding="async" data-nimg="1"
+                     style="color: transparent;" src="./assets/img/7day.png">
+                <img alt="" loading="lazy" width="48" height="60" decoding="async" data-nimg="1"
+                     style="color: transparent;" src="./assets/img/warranty.png">
+                <img alt="" loading="lazy" width="44" height="60" decoding="async" data-nimg="1"
+                     style="color: transparent;" src="./assets/img/online_support.png">
+                <img alt="" loading="lazy" width="48" height="60" decoding="async" data-nimg="1"
+                     style="color: transparent;" src="./assets/img/instant_delivery.png"></div>
+        </div>
+        <div class="container mx-auto mt-[30px] flex w-full flex-col items-center gap-[10px] px-[10px]">
+            <div>
+                <div class="flex gap-[6px] leading-[30px]">
+                    <span class="text-dark_grey">فروشگاه اینترنتی</span>
+                    <span class="text-red-primary">هگمتا وب</span>
+                </div>
+                <div class="text-justify text-[11px] text-semi_dark leading-[30px]">فروشگاه اینترنتی وی‌جی‌نا به طور
+                    رسمی در فروردین ماه ۹۹ با توجه به رشد روزافزون خدمات اینترنتی و دنیای تکنولوژی در جهان امروز و نیاز
+                    به کالاهای دیجیتال تاسیس شد. هدف این فروشگاه اینترنتی خدمت‌رسانی و تامین جدیدترین مدل‌ها از
+                    معتبرترین برند‌های کالای دیجیتال ، لوازم خانگی و سرگرمی است.
+                </div>
+            </div>
+            <div class=" flex w-full flex-row justify-center gap-[20px] px-[10px]">
+                <div class="relative">
+                    <a referrerpolicy="origin" target="_blank"
+                       href="https://trustseal.enamad.ir/?id=156283&amp;Code=0RwHrwPvH32n1YTir9mFpdwh7mDeqXrI">
+                        <img referrerpolicy="origin" src="./assets/img/logo.png" alt=""
+                             style="cursor: pointer; width: 80px; height: 80px;">
+                    </a>
+                </div>
+                <div>
+                    <img referrerpolicy="origin" id="rgvjesgtjxlzjzpeapfurgvj"
+                         style="cursor: pointer; width: 80px; height: 80px; object-fit: contain;" alt="samandehi"
+                         src="./assets/img/samandehi.webp"></div>
+            </div>
+        </div>
+        <div class="mt-[23px] w-full border-[#f5f6f7] border-t px-[10px] pt-[10px]">
+            <div class="lg:w-[1024px] xl:w-[1280px] mx-auto flex w-full items-center justify-between">
+                <div class="flex flex-col items-start text-[12px] font-light text-dark_grey">
+                    <div>© کلیه حقوق این وب سایت متعلق به هگمتا وب است.</div>
+                    <div dir="ltr">© Copyright 2025 hegmata-web.com</div>
+                </div>
+                <div class="flex gap-[14px]">
+                    <img alt="logo" loading="lazy" width="15" height="15" decoding="async" data-nimg="1"
+                         style="color: transparent;" src="./assets/img/instagram.png">
+                    <img alt="logo" loading="lazy" width="15" height="15" decoding="async" data-nimg="1"
+                         style="color: transparent;" src="./assets/img/linkedin.png"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--footer section start-->
+<footer class="fixed bottom-0 z-[98] overflow-scroll flex h-[70px] w-full items-center justify-around bg-white shadow-all_sides lg:hidden ">
+    <div class="flex flex-col items-center gap-2 font-bold text-[#e10a0a]">
+        <div>
+            <svg width="24" height="24" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M11 0C17.0738 0 22 4.9235 22 11C22 17.0738 17.0765 22 11 22C4.92623 22 0 17.0765 0 11C0 10.9262 0.00273491 10.8525 0.00273491 10.7787C8.46175 6.29508 19.4016 8.46448 9.67214 19.3388C14.0847 17.1612 17.4699 14.0765 18.3115 11.2322C19.6831 6.5847 15.9208 4.85792 10.918 5.31421C6.91804 5.68033 3.14481 7.22951 0.103826 9.47814C0.846996 4.12295 5.43989 0 11 0Z"
+                      fill="currentColor"></path>
+            </svg>
+        </div>
+        <span class="text-[10px]">خانه</span>
+    </div>
+    <a href="./category.html">
+        <div class="flex flex-col items-center gap-2 font-semibold text-[#9e9e9e]">
+            <div>
+                <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.36195 15.9368C4.2002 16.3273 4.2002 16.8223 4.2002 17.8125C4.2002 18.8026 4.2002 19.2977 4.36195 19.6882C4.57763 20.2089 4.99156 20.6226 5.51225 20.8382C5.90276 21 6.39783 21 7.38796 21C8.37809 21 8.87291 21 9.26343 20.8382C9.78412 20.6226 10.1977 20.2089 10.4134 19.6882C10.5751 19.2977 10.5751 18.8026 10.5751 17.8125C10.5751 16.8224 10.5751 16.3273 10.4134 15.9368C10.1977 15.4161 9.78412 15.0024 9.26343 14.7867C8.87291 14.625 8.37809 14.625 7.38796 14.625C6.39783 14.625 5.90276 14.625 5.51225 14.7867C4.99156 15.0024 4.57763 15.4161 4.36195 15.9368Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M14.987 5.31178C14.8253 5.70229 14.8253 6.19736 14.8253 7.18748C14.8253 8.17761 14.8253 8.67268 14.987 9.0632C15.2027 9.58388 15.6166 9.99758 16.1373 10.2133C16.5278 10.375 17.0229 10.375 18.013 10.375C19.0032 10.375 19.498 10.375 19.8885 10.2133C20.4092 9.99758 20.8228 9.58388 21.0384 9.0632C21.2002 8.67268 21.2002 8.17762 21.2002 7.1875C21.2002 6.19737 21.2002 5.70229 21.0384 5.31178C20.8228 4.7911 20.4092 4.37743 19.8885 4.16176C19.498 4 19.0032 4 18.013 4C17.0229 4 16.5278 4 16.1373 4.16176C15.6166 4.37743 15.2027 4.7911 14.987 5.31178Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M4.36195 5.31178C4.2002 5.70229 4.2002 6.19736 4.2002 7.18748C4.2002 8.17761 4.2002 8.67268 4.36195 9.0632C4.57763 9.58388 4.99156 9.99758 5.51225 10.2133C5.90276 10.375 6.39783 10.375 7.38796 10.375C8.37809 10.375 8.87291 10.375 9.26343 10.2133C9.78412 9.99758 10.1977 9.58388 10.4134 9.0632C10.5751 8.67268 10.5751 8.17762 10.5751 7.1875C10.5751 6.19737 10.5751 5.70229 10.4134 5.31178C10.1977 4.7911 9.78412 4.37743 9.26343 4.16176C8.87291 4 8.37809 4 7.38796 4C6.39783 4 5.90276 4 5.51225 4.16176C4.99156 4.37743 4.57763 4.7911 4.36195 5.31178Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M14.987 15.9368C14.8253 16.3273 14.8253 16.8223 14.8253 17.8125C14.8253 18.8026 14.8253 19.2977 14.987 19.6882C15.2027 20.2089 15.6166 20.6226 16.1373 20.8382C16.5278 21 17.0229 21 18.013 21C19.0032 21 19.498 21 19.8885 20.8382C20.4092 20.6226 20.8228 20.2089 21.0384 19.6882C21.2002 19.2977 21.2002 18.8026 21.2002 17.8125C21.2002 16.8224 21.2002 16.3273 21.0384 15.9368C20.8228 15.4161 20.4092 15.0024 19.8885 14.7867C19.498 14.625 19.0032 14.625 18.013 14.625C17.0229 14.625 16.5278 14.625 16.1373 14.7867C15.6166 15.0024 15.2027 15.4161 14.987 15.9368Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+            </div>
+            <span class="text-[10px]">دسته بندی</span>
+        </div>
+    </a>
+
+    <a href="./cart(1).html" class="flex flex-col items-center gap-2 font-semibold text-[#9e9e9e]">
+        <svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.3994 20C17.3994 19.4477 17.8471 19 18.3994 19C18.9517 19 19.3994 19.4477 19.3994 20C19.3994 20.5523 18.9517 21 18.3994 21C17.8471 21 17.3994 20.5523 17.3994 20Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M8.39941 20C8.39941 19.4477 8.84713 19 9.39941 19C9.9517 19 10.3994 19.4477 10.3994 20C10.3994 20.5523 9.9517 21 9.39941 21C8.84713 21 8.39941 20.5523 8.39941 20Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M3.39941 3H5.16713C5.6494 3 6.06296 3.3442 6.15051 3.81845L8.39941 16" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M10.3994 6H20.1424C20.7854 6 21.2614 6.59824 21.1168 7.22486L19.2706 15.2249C19.1659 15.6786 18.7619 16 18.2962 16H8.39941"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="text-[10px]">سبدخرید</span>
+    </a>
+    <a href="./loginmobile.html" class="flex flex-col items-center gap-2 font-semibold text-[#9e9e9e]">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M8.71505 4C7.85847 4 7.27617 4.00078 6.82608 4.03755C6.38767 4.07337 6.16347 4.1383 6.00707 4.21799C5.63074 4.40973 5.32478 4.7157 5.13303 5.09202C5.05334 5.24842 4.98842 5.47262 4.9526 5.91104C4.91582 6.36113 4.91505 6.94342 4.91505 7.8V15.2843C4.91505 16.1408 4.91582 16.7231 4.9526 17.1732C4.98842 17.6116 5.05334 17.8358 5.13303 17.9922C5.32478 18.3686 5.63074 18.6745 6.00707 18.8663C6.16347 18.946 6.38767 19.0109 6.82609 19.0467C7.27617 19.0835 7.85847 19.0843 8.71504 19.0843H11.1759C11.9835 19.0843 12.5325 19.0836 12.9576 19.0508C13.3721 19.0188 13.5853 18.9607 13.7342 18.8898C14.1484 18.6925 14.4823 18.3587 14.6796 17.9444C14.7505 17.7956 14.8086 17.5823 14.8405 17.1679C14.8733 16.7427 14.874 16.1937 14.874 15.3861L14.874 14.959C14.874 14.4067 15.3217 13.959 15.874 13.959C16.4263 13.959 16.874 14.4067 16.874 14.959L16.874 15.3861L16.874 15.425V15.425C16.874 16.184 16.874 16.8105 16.8346 17.3217C16.7937 17.8523 16.7059 18.3412 16.4852 18.8045C16.0905 19.6331 15.4229 20.3007 14.5943 20.6954C14.131 20.9161 13.6421 21.0039 13.1115 21.0448C12.6002 21.0843 11.9738 21.0843 11.2148 21.0843H11.1759H8.71504H8.67382C7.86882 21.0843 7.20443 21.0843 6.66322 21.0401C6.10112 20.9941 5.58442 20.8956 5.09909 20.6483C4.34644 20.2648 3.73452 19.6529 3.35102 18.9002C3.10373 18.4149 3.00517 17.8982 2.95924 17.3361C2.91503 16.7949 2.91504 16.1306 2.91505 15.3256V15.3255V15.2843V7.8V7.75873C2.91503 6.95374 2.91502 6.28938 2.95924 5.74818C3.00517 5.18608 3.10373 4.66937 3.35102 4.18404C3.73451 3.43139 4.34644 2.81947 5.09908 2.43597C5.58442 2.18868 6.10112 2.09012 6.66322 2.04419C7.20442 1.99998 7.86878 1.99999 8.67375 2H8.71505H11.1758H11.2147C11.9738 1.99999 12.6002 1.99998 13.1115 2.03942C13.6421 2.08035 14.131 2.16812 14.5944 2.38885C15.4229 2.78355 16.0905 3.45115 16.4852 4.27966C16.7059 4.74298 16.7937 5.2319 16.8346 5.76255C16.874 6.27379 16.874 6.90027 16.874 7.65929V7.6593L16.874 7.6982L16.874 8.12528C16.874 8.67756 16.4263 9.12528 15.874 9.12528C15.3217 9.12528 14.874 8.67756 14.874 8.12528L14.874 7.6982C14.874 6.89056 14.8733 6.34156 14.8405 5.91638C14.8086 5.5019 14.7505 5.28868 14.6796 5.13983C14.4822 4.72557 14.1485 4.39177 13.7342 4.19442C13.5853 4.12351 13.3721 4.06547 12.9576 4.03349C12.5325 4.00069 11.9835 4 11.1758 4H8.71505ZM10.8966 7.41399C11.2871 7.02346 11.9202 7.02346 12.3108 7.41399C12.7013 7.80451 12.7013 8.43768 12.3108 8.8282L10.601 10.5379H21C21.5523 10.5379 22 10.9857 22 11.5379C22 12.0902 21.5523 12.5379 21 12.5379H10.601L12.3108 14.2477C12.7013 14.6382 12.7013 15.2714 12.3108 15.6619C11.9202 16.0524 11.2871 16.0524 10.8966 15.6619L7.4797 12.2451C7.08918 11.8545 7.08918 11.2214 7.4797 10.8308L10.8966 7.41399Z"
+                  fill="currentColor"></path>
+        </svg>
+        <span class="text-[10px]">ورود</span>
+    </a>
+</footer>
+
+<!--javascript-->
+<script src="assets/js/swiper-bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
